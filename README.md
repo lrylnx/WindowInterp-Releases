@@ -8,6 +8,8 @@
 
 简体中文 · English · [日本語](docs/languages.md#日本語) · [한국어](docs/languages.md#한국어) · [Español](docs/languages.md#español) · [Français](docs/languages.md#français) · [Deutsch](docs/languages.md#deutsch) · [Português](docs/languages.md#português) · [Русский](docs/languages.md#русский) · [Italiano](docs/languages.md#italiano)
 
+![WindowInterp window interpolation controls](assets/window-interpolation.webp)
+
 ## Features
 
 - **Window frame interpolation.** Select a window and click **Start**. A click-through overlay follows the source while it moves or resizes.
@@ -15,6 +17,8 @@
 - **Refresh synchronization and cadence detection.** WindowInterp estimates source cadence from changes in the captured picture and schedules frames against the display refresh. Seeking and variable-frame-rate playback use media timestamps in the local player.
 - **Quality and performance controls.** Choose native processing resolution or the 960p balanced mode for captured windows. The optional HUD reports real presentation FPS, frame gaps, dropped frames and GPU work.
 - **English and Simplified Chinese interface.** The app follows the language macOS selects for it. This release translates the main controls and player. Some diagnostics and less-used messages are still in Chinese.
+
+![WindowInterp playing an animated demo in its local video player](assets/video-player.webp)
 
 ## Install and use
 
@@ -34,5 +38,7 @@ Requires **Apple Silicon and macOS 15 or later**. Playback smoothness depends on
 - **界面语言**跟随 macOS 的应用语言。主要界面支持简体中文和英文，部分诊断仍为中文。
 
 需 Apple Silicon 和 macOS 15 或更新版本。下载并解压后将 App 放进「应用程序」。使用窗口插帧时，按系统提示授予屏幕录制权限。成品为本地签名，尚未完成 Apple 公证。
+
+[查看简体中文界面截图](assets/controller-zh.webp)
 
 [发布记录](https://github.com/lrylnx/WindowInterp-Releases/releases) · [问题反馈](https://github.com/lrylnx/WindowInterp-Releases/issues)
