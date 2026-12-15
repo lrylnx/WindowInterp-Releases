@@ -1,40 +1,38 @@
-# 窗口插帧助手 · 成品下载
+# WindowInterp for macOS · 窗口插帧助手
 
-给 macOS 窗口做插帧：抓取任意窗口，在覆盖层里插帧显示，鼠标键盘照常穿透到原应用。自带一个能插帧的本地视频播放器。
+**Frame interpolation for macOS windows and local videos.** WindowInterp generates intermediate frames to make motion smoother on Apple Silicon Macs. It includes a refresh-synced LSFG mode, an Apple-native option, and a standalone local video player.
 
-**本仓库只放打包好的成品，不提供源码。**
+**macOS 窗口插帧与本地视频补帧。** 选中窗口即可开启插帧，覆盖层允许鼠标和键盘继续操作源应用。内置播放器可直接处理本地视频的解码帧。
 
-## 下载
+[Download the latest release · 下载最新版](https://github.com/lrylnx/WindowInterp-Releases/releases/latest)
 
-最新版本见 → [Releases](https://github.com/lrylnx/WindowInterp-Releases/releases/latest)
+简体中文 · English · [日本語](docs/languages.md#日本語) · [한국어](docs/languages.md#한국어) · [Español](docs/languages.md#español) · [Français](docs/languages.md#français) · [Deutsch](docs/languages.md#deutsch) · [Português](docs/languages.md#português) · [Русский](docs/languages.md#русский) · [Italiano](docs/languages.md#italiano)
 
-| 包 | 界面 | 系统要求 |
-| --- | --- | --- |
-| `WindowInterp-1.6.35.zip` | 一键版：选窗口 → 开始插帧 | macOS 15+，Apple Silicon |
+## Features
 
-只有一个包。内核默认走「LSFG 刷新同步 · 原版」，也可以在控制窗菜单里切到「苹果原生」（需要系统与硬件支持）。
+- **Window frame interpolation.** Select a window and click **Start**. A click-through overlay follows the source while it moves or resizes.
+- **Local video frame interpolation.** Open a file in the controller. The player includes seeking, full screen, single-file repeat, folder playback and an optional brightness boost.
+- **Refresh synchronization and cadence detection.** WindowInterp estimates source cadence from changes in the captured picture and schedules frames against the display refresh. Seeking and variable-frame-rate playback use media timestamps in the local player.
+- **Quality and performance controls.** Choose native processing resolution or the 960p balanced mode for captured windows. The optional HUD reports real presentation FPS, frame gaps, dropped frames and GPU work.
+- **English and Simplified Chinese interface.** The app follows the language macOS selects for it. This release translates the main controls and player. Some diagnostics and less-used messages are still in Chinese.
 
-## 1.6.35 的重点
+## Install and use
 
-- **内核精简**：移除 RIFE 实验内核（512×320 模型）与 VK 实验内核，只留稳定的「刷新同步 · 原版」和「苹果原生」。旧设置里的 rife / vk 会自动回落到原版。
-- **本地视频播放器搬到主页**：控制窗右上角「打开本地视频」。独立进程，可以一边给窗口插帧一边放片；再打开别的文件会复用同一个播放器窗口。
-- **播放器自动隐藏**：鼠标静止 5 秒，底部控制条、标题栏、鼠标指针一起淡出；一动鼠标就回来。鼠标停在控制条上时不会收。
-- **单文件循环**（快捷键 L）；关掉时按同目录列表连播。上一集 / 下一集 / 时间轴 / 全屏都有，空格播放暂停、←/→ 前后 5 秒、F 全屏。
-- **统计信息改成右上角 HUD**，不再把进度条挤得一会儿长一会儿短。
-- **可设为默认播放器**：菜单「设为默认视频播放器」。macOS 15 之后系统不允许 App 静默改默认打开方式，改不动时会给出「显示简介 › 打开方式 › 更改全部」的手动步骤。
-- 修掉：同目录列表在 `/tmp` 等符号链接路径下重复/选中错位；开始按钮禁用态蓝底白字看不见。
+1. Download and unzip the release. Move the app to **Applications**.
+2. Open the app. The release is locally signed. The release has not been notarized by Apple.
+3. Grant **Screen Recording** permission when macOS requests it for window capture.
+4. Select a window and click **Start**, or click **Open Video** for a local file.
 
-## 安装
+Requires **Apple Silicon and macOS 15 or later**. Playback smoothness depends on the source cadence, display, resolution and GPU load. Protected video may be unavailable for capture. Short tests cover 50, 60, 75, 100 and 120 Hz. Higher rates were checked in timing simulations. Moving a window across displays can briefly interrupt presentation.
 
-1. 下载 zip 解压，把「窗口插帧助手.app」拖进「应用程序」。
-2. **首次打开要过 Gatekeeper**：本 App 用本地证书签名、没做公证，系统会拦一次。右键点 App › 打开，或终端执行
-   `xattr -dr com.apple.quarantine "/Applications/窗口插帧助手.app"`
-3. 按提示授予「屏幕录制」权限，然后选窗口 → 开始插帧。
+## 功能
 
-> 每次重新构建后系统可能认为「应用已更换」而要求重新授权屏幕录制，这是本地自签证书的正常现象。
+- **窗口插帧**支持目标窗口跟随，可在移动或调整大小时跟随源窗口。
+- **本地视频直连**支持进度跳转、全屏、单片循环和同目录连播。
+- **显示刷新同步**会估算源节奏并根据显示时点调度。支持 LSFG 和系统与硬件兼容时的苹果原生插帧。
+- **性能统计**可查看实际呈现帧率、长帧、丢帧和 GPU 开销。窗口模式提供原始分辨率和 960p 平衡档。
+- **界面语言**跟随 macOS 的应用语言。主要界面支持简体中文和英文，部分诊断仍为中文。
 
-## 使用提示
+需 Apple Silicon 和 macOS 15 或更新版本。下载并解压后将 App 放进「应用程序」。使用窗口插帧时，按系统提示授予屏幕录制权限。成品为本地签名，尚未完成 Apple 公证。
 
-- 声音由原应用播放，插帧会带来一点音画延迟；不支持 DRM 画面，输出 SDR / 8-bit。
-- 播放器通过 SLSFG 直接处理解码帧，4K 片源建议在控制窗里选 960p 工作分辨率省电。
-- 按「现状」提供，只对你有权观看的内容使用插帧。
+[发布记录](https://github.com/lrylnx/WindowInterp-Releases/releases) · [问题反馈](https://github.com/lrylnx/WindowInterp-Releases/issues)
