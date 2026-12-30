@@ -8,15 +8,11 @@
 
 <br clear="left" />
 
-### 下载与源码
+### 版本说明
 
-- **下载最新成品（v2.0.8，DMG 安装包）**：[WindowInterp-Releases Releases](https://github.com/lrylnx/WindowInterp-Releases/releases/latest) · [直接下载 DMG](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.8/FrameGlide-Predict-2.0.8-arm64.dmg)
-- **完整源代码与构建说明**：历史 v2.0 完整源码包可在 [v2.0 发布页](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.0) 下载 `FrameGlide-Source-2.0.zip`；源码仓库 [WindowInterp-Source](https://github.com/lrylnx/WindowInterp-Source)（当前设为私有，仅所有者可见）
-- [发布记录](https://github.com/lrylnx/WindowInterp-Releases/releases) · [问题反馈](https://github.com/lrylnx/WindowInterp-Releases/issues) · [其他语言简介](docs/languages.md)（多语言简介整理自早期版本）
+旧版安装包已撤下。[查看发布记录](https://github.com/lrylnx/WindowInterp-Releases/releases) · [问题反馈](https://github.com/lrylnx/WindowInterp-Releases/issues) · [其他语言](docs/languages.md)
 
-> **最新 v2.0.8：** 新增并持续优化预测低延迟模式、游戏呈现调度与手动四倍插帧；详见 [v2.0.8 更新说明](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.0.8)。
-
-> 2.0 延续 1.7.24 的 FXFG 光流插帧引擎与调度实现，**不改变光流、排程与采集链路的性能参数**；本次升级集中在全新 UI、悬浮一键插帧、图标与日常操作体验。
+以下为 2.0 版的功能介绍。
 
 ---
 
@@ -185,19 +181,6 @@
 
 ---
 
-## 九、安装与从旧版（WindowInterp）迁移
-
-1. 在 [Releases 页面](https://github.com/lrylnx/WindowInterp-Releases/releases/latest) 下载 `FrameGlide-2.0-arm64.zip` 并解压，得到顶层文件夹 `FrameGlide.app`（内部已包含完整的 `FXFG-Worker` 播放/插帧引擎组件）。
-2. 将 `FrameGlide.app` 移入「应用程序」（`/Applications` 或 `~/Applications`）。**请保持文件名为 `FrameGlide.app`**，不要加 `.2.0` 之类后缀，否则 macOS 可能把 `.0` 当成扩展名，导致权限列表里的名字被截断。
-3. **本地临时签名说明**：软件使用绑定 Bundle ID 的本机临时签名，**未经 Apple 公证**。首次打开如遇系统拦截，请右键 App 选择「打开」，或在「系统设置 → 隐私与安全性」中点击「仍要打开」。
-4. **先退出旧版**：从 1.7.x 的 WindowInterp 升级前，请先退出旧版本进程再启动 2.0，避免覆盖层与全局快捷键占用冲突。
-5. **授权一次屏幕录制权限**：2.0 的 Bundle ID 与早期 WindowInterp 不同，首次用于窗口/游戏插帧时请按引导授予「屏幕录制」权限；之后在同一位置升级 2.x 版本无需反复授权。仅播放本地视频可跳过授权。
-6. **快捷键习惯提示**：早期版本说明中的 `⌃⌥P` / `⌃⌥S` 等符号写法，在新界面中统一显示为 `Control+Option+P` / `Control+Option+S`（键位本身不变）。
-
-**系统与体验边界**：需要 Apple Silicon 与 macOS 15 或更新版本。实际流畅度取决于源窗口刷新节奏、显示器刷新率、分辨率与 GPU 负载；受版权保护的 DRM 视频可能无法被采集；窗口跨不同刷新率显示器移动时呈现可能短暂中断调整。
-
----
-
 ## English Overview
 
 **FrameGlide 2.0** (formerly WindowInterp) is a real-time frame interpolation tool for macOS windows, games, capture-card previews and local videos on Apple Silicon Macs running macOS 15 or later. It inserts motion-compensated frames while passing keyboard and mouse input straight through to the source window.
@@ -207,5 +190,3 @@
 - **Redesigned dual-column UI**: Rounded gradient selection card, crisp ImageIO-decoded app icons, equal-width Favorite/Hidden/Other-Space filters, right-click favorite/hide, per-app profiles (isolated per Wine/CrossOver game), four scene modes (Video display-timed, Manual multiplier, Game low-latency, Capture preview), three one-click presets, collapsible advanced settings, and Light/Dark appearance support.
 - **Full settings & hotkeys**: General toggles for startup behavior, menu-bar FPS, HUD stats, and hover pill; fully customizable global shortcuts (`Control+Option+F/S/P/M/H/Q` by default) with conflict detection and one-click reset.
 - **Local video player & monitor**: Built-in interpolated video player with seeking, fullscreen, repeat, folder playback, brightness boost and SRT/VTT external subtitles; dedicated pipeline Monitor window with curves, event logs and JSON export.
-
-Full source code is bundled in `FrameGlide-Source-2.0.zip` on the Releases page. The [WindowInterp-Source](https://github.com/lrylnx/WindowInterp-Source) repository is currently private (owner-only).
