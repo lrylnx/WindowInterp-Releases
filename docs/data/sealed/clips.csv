@@ -1,0 +1,6 @@
+scene,width,height,fps,duration,frames,maxPtsErrorMS
+cliplake24.mp4,1920,1080,24,21.0,504,0.0
+clipmatch30.mp4,1920,1080,30,21.0,630,0.0
+clipmatch60.mp4,1920,1080,60,21.0,1260,0.0
+clipmontage24.mp4,1920,1080,24,21.0,504,0.0
+cliptype25.mp4,1920,1080,25,21.0,525,0.0

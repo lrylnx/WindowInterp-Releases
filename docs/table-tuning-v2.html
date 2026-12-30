@@ -1,0 +1,47 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>早期调优与未纳入试验 · v2 | FrameGlide Predict 2.0.14 · WindowInterp</title>
+<meta name="description" content="早期调优与未纳入试验 · v2 · FrameGlide Predict 帧流 2.0.14 · Apple M1 Max 24 核 GPU、64 GB、macOS 15.8.1 内屏 60 Hz / 120 Hz 游戏插帧与视频补帧实测。"><link rel="canonical" href="https://lrylnx.github.io/WindowInterp-Releases/table-tuning-v2.html"><link rel="stylesheet" href="style.css"></head><body><header><nav><a href="index.html">FrameGlide　帧流</a><a href="index.html#compare">性能对照</a><a href="runs.html">292 轮明细</a><a href="gallery.html">画质样张</a><a href="catalog.html">全部数据</a><a href="method.html">测法</a><a href="https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.0.14">下载</a></nav></header><main><div class="eyebrow">WINDOWINTERP　/　APPLE SILICON　/　BUILD 67</div><h1>早期调优与未纳入试验 · v2</h1><p>这些数据单独归档，未计入 292 轮。 空值显示为横线。宽表可左右滚动。</p><p><a href="data/tuning/v2.csv">下载 CSV</a>　·　44 行　·　<a href="method.html">字段和统计方法</a></p><div class="scroll" tabindex="0"><table><thead><tr><th>record</th><th>inputs</th><th>originalCorrect</th><th>combinedCorrect</th><th>originalTotal</th><th>combinedTotal</th><th>actualTotal</th><th>changed</th></tr></thead><tbody>
+<tr><td>lab/cross/r1-Air-60-pass-predict-30.tsv</td><td>405</td><td>379</td><td>379</td><td>810</td><td>810</td><td>822</td><td>0</td></tr>
+<tr><td>lab/cross/r1-Air-60-range-predict-40.tsv</td><td>545</td><td>334</td><td>348</td><td>820</td><td>820</td><td>844</td><td>20</td></tr>
+<tr><td>lab/cross/r1-Max-60-pass-predict-30.tsv</td><td>404</td><td>338</td><td>338</td><td>809</td><td>809</td><td>812</td><td>0</td></tr>
+<tr><td>lab/cross/r1-Max-60-range-predict-40.tsv</td><td>550</td><td>546</td><td>546</td><td>825</td><td>825</td><td>829</td><td>0</td></tr>
+<tr><td>lab/cross/r1-src-60-pass-predict-30.tsv</td><td>404</td><td>299</td><td>299</td><td>806</td><td>806</td><td>813</td><td>0</td></tr>
+<tr><td>lab/cross/r1-src-60-range-predict-40.tsv</td><td>551</td><td>363</td><td>390</td><td>828</td><td>827</td><td>844</td><td>43</td></tr>
+<tr><td>lab/cross/r2-Air-60-pass-predict-30.tsv</td><td>406</td><td>371</td><td>371</td><td>812</td><td>812</td><td>813</td><td>0</td></tr>
+<tr><td>lab/cross/r2-Air-60-range-predict-40.tsv</td><td>548</td><td>407</td><td>423</td><td>827</td><td>826</td><td>872</td><td>28</td></tr>
+<tr><td>lab/cross/r2-Max-60-pass-predict-30.tsv</td><td>406</td><td>363</td><td>363</td><td>812</td><td>812</td><td>814</td><td>0</td></tr>
+<tr><td>lab/cross/r2-Max-60-range-predict-40.tsv</td><td>551</td><td>425</td><td>447</td><td>830</td><td>829</td><td>858</td><td>32</td></tr>
+<tr><td>lab/cross/r2-src-60-pass-predict-30.tsv</td><td>406</td><td>358</td><td>358</td><td>812</td><td>812</td><td>824</td><td>0</td></tr>
+<tr><td>lab/cross/r2-src-60-range-predict-40.tsv</td><td>548</td><td>436</td><td>456</td><td>823</td><td>824</td><td>851</td><td>33</td></tr>
+<tr><td>lab/cross/r3-Air-60-pass-predict-30.tsv</td><td>405</td><td>370</td><td>370</td><td>811</td><td>811</td><td>820</td><td>0</td></tr>
+<tr><td>lab/cross/r3-Air-60-range-predict-40.tsv</td><td>549</td><td>413</td><td>434</td><td>826</td><td>825</td><td>864</td><td>32</td></tr>
+<tr><td>lab/cross/r3-Max-60-pass-predict-30.tsv</td><td>404</td><td>333</td><td>333</td><td>807</td><td>807</td><td>816</td><td>0</td></tr>
+<tr><td>lab/cross/r3-Max-60-range-predict-40.tsv</td><td>549</td><td>411</td><td>439</td><td>827</td><td>827</td><td>850</td><td>45</td></tr>
+<tr><td>lab/cross/r3-src-60-pass-predict-30.tsv</td><td>406</td><td>333</td><td>333</td><td>813</td><td>813</td><td>802</td><td>0</td></tr>
+<tr><td>lab/cross/r3-src-60-range-predict-40.tsv</td><td>545</td><td>385</td><td>404</td><td>820</td><td>820</td><td>849</td><td>28</td></tr>
+<tr><td>lab/compare/r1-Air-60-pass-predict-30.tsv</td><td>346</td><td>333</td><td>333</td><td>692</td><td>692</td><td>693</td><td>0</td></tr>
+<tr><td>lab/compare/r1-Air-60-range-predict-40.tsv</td><td>471</td><td>385</td><td>403</td><td>705</td><td>705</td><td>729</td><td>25</td></tr>
+<tr><td>lab/compare/r1-Max-60-pass-predict-30.tsv</td><td>345</td><td>323</td><td>323</td><td>690</td><td>690</td><td>688</td><td>0</td></tr>
+<tr><td>lab/compare/r1-Max-60-range-predict-40.tsv</td><td>471</td><td>429</td><td>434</td><td>709</td><td>709</td><td>713</td><td>13</td></tr>
+<tr><td>lab/trial/async-src-60-orbit-predict-30.tsv</td><td>285</td><td>271</td><td>271</td><td>570</td><td>570</td><td>568</td><td>0</td></tr>
+<tr><td>lab/trial/async-src-60-pass-predict-30.tsv</td><td>286</td><td>215</td><td>215</td><td>571</td><td>571</td><td>577</td><td>0</td></tr>
+<tr><td>lab/trial/async-src-60-range-predict-40.tsv</td><td>390</td><td>314</td><td>324</td><td>586</td><td>587</td><td>596</td><td>22</td></tr>
+<tr><td>lab/trial/three-src-60-orbit-predict-30.tsv</td><td>286</td><td>230</td><td>230</td><td>572</td><td>572</td><td>566</td><td>0</td></tr>
+<tr><td>lab/trial/three-src-60-pass-predict-30.tsv</td><td>286</td><td>277</td><td>277</td><td>572</td><td>572</td><td>573</td><td>0</td></tr>
+<tr><td>lab/trial/three-src-60-range-predict-40.tsv</td><td>391</td><td>271</td><td>298</td><td>589</td><td>590</td><td>612</td><td>37</td></tr>
+<tr><td>lab/trial/two-src-60-orbit-predict-30.tsv</td><td>283</td><td>228</td><td>228</td><td>566</td><td>566</td><td>559</td><td>0</td></tr>
+<tr><td>lab/trial/two-src-60-pass-predict-30.tsv</td><td>285</td><td>265</td><td>265</td><td>570</td><td>570</td><td>582</td><td>0</td></tr>
+<tr><td>lab/trial/two-src-60-range-predict-40.tsv</td><td>390</td><td>301</td><td>315</td><td>589</td><td>590</td><td>609</td><td>24</td></tr>
+<tr><td>lab/tune/phase-0.15-src-60-pass-predict-30.tsv</td><td>316</td><td>301</td><td>301</td><td>632</td><td>632</td><td>645</td><td>0</td></tr>
+<tr><td>lab/tune/phase-0.15-src-60-range-predict-40.tsv</td><td>430</td><td>314</td><td>338</td><td>646</td><td>646</td><td>685</td><td>38</td></tr>
+<tr><td>lab/tune/phase-0.3-src-60-pass-predict-30.tsv</td><td>316</td><td>299</td><td>299</td><td>632</td><td>632</td><td>639</td><td>0</td></tr>
+<tr><td>lab/tune/phase-0.3-src-60-range-predict-40.tsv</td><td>429</td><td>329</td><td>347</td><td>646</td><td>647</td><td>672</td><td>28</td></tr>
+<tr><td>lab/tune/phase0-src-60-pass-predict-30.tsv</td><td>315</td><td>300</td><td>300</td><td>630</td><td>630</td><td>641</td><td>0</td></tr>
+<tr><td>lab/tune/phase0-src-60-range-predict-40.tsv</td><td>429</td><td>324</td><td>339</td><td>645</td><td>646</td><td>667</td><td>22</td></tr>
+<tr><td>Air/../finalRun/aim_Merge_1_1798564391349560000/trace.tsv</td><td>397</td><td>397</td><td>397</td><td>882</td><td>882</td><td>882</td><td>0</td></tr>
+<tr><td>Air/../finalRun/arc_Merge_1_1798564408134642000/trace.tsv</td><td>556</td><td>551</td><td>551</td><td>900</td><td>900</td><td>901</td><td>0</td></tr>
+<tr><td>Air/../finalRun/film_Merge_1_1798564424906411000/trace.tsv</td><td>351</td><td>351</td><td>351</td><td>878</td><td>878</td><td>878</td><td>0</td></tr>
+<tr><td>Air/../finalRun/hud_Merge_1_1798564475239705000/trace.tsv</td><td>446</td><td>446</td><td>446</td><td>892</td><td>892</td><td>892</td><td>0</td></tr>
+<tr><td>Air/../finalRun/near_Merge_1_1798564458481991000/trace.tsv</td><td>682</td><td>682</td><td>682</td><td>909</td><td>909</td><td>909</td><td>0</td></tr>
+<tr><td>Air/../finalRun/road_Merge_1_1798564374532076000/trace.tsv</td><td>433</td><td>433</td><td>433</td><td>866</td><td>866</td><td>866</td><td>0</td></tr>
+<tr><td>Air/../finalRun/vary_Merge_1_1798564441717047000/trace.tsv</td><td>583</td><td>558</td><td>556</td><td>891</td><td>891</td><td>890</td><td>3</td></tr></tbody></table></div></main><footer>FrameGlide Predict 2.0.14　·　2026-12-30　·　<a href="index.html">性能首页</a>　·　<a href="catalog.html">数据目录</a>　·　<a href="https://github.com/lrylnx/WindowInterp-Releases">GitHub</a></footer></body></html>

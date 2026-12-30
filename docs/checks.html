@@ -1,0 +1,268 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>调度、GPU、界面和素材校验 | FrameGlide Predict 2.0.14 · WindowInterp</title>
+<meta name="description" content="调度、GPU、界面和素材校验 · FrameGlide Predict 帧流 2.0.14 · Apple M1 Max 24 核 GPU、64 GB、macOS 15.8.1 内屏 60 Hz / 120 Hz 游戏插帧与视频补帧实测。"><link rel="canonical" href="https://lrylnx.github.io/WindowInterp-Releases/checks.html"><link rel="stylesheet" href="style.css"></head><body><header><nav><a href="index.html">FrameGlide　帧流</a><a href="index.html#compare">性能对照</a><a href="runs.html">292 轮明细</a><a href="gallery.html">画质样张</a><a href="catalog.html">全部数据</a><a href="method.html">测法</a><a href="https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.0.14">下载</a></nav></header><main><div class="eyebrow">WINDOWINTERP　/　APPLE SILICON　/　BUILD 67</div><h1>调度、GPU、界面和素材校验</h1><p>原测试版的独立回归记录。调度模拟中的高刷新率不代表同频显示器实测。原版编译诊断已剔除。</p><h2>调度和游戏</h2><pre>PASS 1304 constant-rate schedules
+PASS 1335 jitter schedules
+PASS 40 variable-rate runs
+PASS pass 12 time steps, pause, scoring, end and restart
+PASS reef 12 time steps, pause, scoring, end and restart
+PASS orbit 12 time steps, pause, scoring, end and restart
+PASS range 12 time steps, pause, scoring, end and restart
+PASS standard 1–12 phases, uniform and arbitrary, per-slot equality, one flow, invalid plans
+PASS balanced 1–12 phases, uniform and arbitrary, per-slot equality, one flow, invalid plans
+PASS performance 1–12 phases, uniform and arbitrary, per-slot equality, one flow, invalid plans
+</pre><h2>实时反馈</h2><pre>PASS 59.94/60 Hz isolated jitter and sustained 60 fps
+PASS compressed 2x pair, sustained faster input and refresh change
+PASS long 27/37/43/46/53 fps capture patterns, refresh change and pause
+PASS compressed capture after late sample, subsequent rate change and pause
+PASS prediction cadence after capture jitter and pause
+PASS live timing, 2x hitch recovery and sustained 4x/6x
+PASS manual high-refresh VSync scheduling, fixed 60 Hz and async fallback
+PASS 7200 manual 4x drawable stalls, ordered originals, bounded catch-up
+PASS 7200 manual 2x drawable stalls and late batch replacement
+PASS 10000 phase samples, original priority, backlog, stale links and fallback
+PASS prediction drawable wait replay 8.35ms, 100 inputs and expired backlog
+PASS instant backlog and 30 fps / normal-latency guards
+PASS bounded instant submit spacing at 60/100/120/144/240 Hz
+PASS catch-up keeps originals within two input intervals
+PASS 2400 instant real-frame deadlines and high refresh fallback
+PASS bounded prediction recovery and unchanged original deadlines
+PASS 12000 sustained latency observations, bounded recovery, stale and pause guards
+PASS 60 Hz timed pairs, 600 jittered deadlines and discontinuity
+PASS live output clock 21600 batches including jitter, late GPU and discontinuities
+PASS native and limited video sizes
+PASS live raster classic, wide, portrait, native and 10004 resizes
+</pre><h2>图像、视频、窗口与快捷键</h2><pre>PASS 12000 batches, manual 4x at 119.88
+PASS 12000 batches, manual 4x at 120.0
+PASS 12000 batches, manual 4x at 144.0
+PASS 12000 batches, manual 2x at 100.0
+PASS 12000 batches, manual 2x at 119.88
+PASS 12000 batches, manual 2x at 120.0
+PASS 12000 batches, manual 2x at 144.0
+PASS 12000 batches, manual 2x at 165.0
+PASS 12000 batches, manual 2x at 240.0
+PASS gap recovery 59.94
+PASS gap recovery 60.0
+PASS gap recovery 120.0
+PASS alternating capture and sustained rate change
+PASS engine=FrayxelEngine mode=standard size=33x37 flow=33x37 levels=1 compact=false half=false wide=false staticDiff 0 moving 5 irregular 5
+PASS engine=FrayxelEngine mode=standard size=81x67 flow=81x67 levels=2 compact=false half=false wide=false staticDiff 0 moving 5 irregular 5
+PASS shared inputs, unchanged originals and identical synthesis standard
+PASS engine=FrayxelEngine mode=standard size=641x359 flow=641x359 levels=5 compact=false half=false wide=false staticDiff 0 moving 5 irregular 5
+PASS engine=FrayxelEngine mode=standard size=1280x720 flow=1280x720 levels=6 compact=false half=false wide=true staticDiff 0 moving 5 irregular 5
+PASS engine=FrayxelEngine mode=balanced size=33x37 flow=33x37 levels=1 compact=false half=false wide=false staticDiff 0 moving 5 irregular 5
+PASS engine=FrayxelEngine mode=balanced size=81x67 flow=81x67 levels=2 compact=true half=false wide=false staticDiff 0 moving 5 irregular 5
+PASS shared inputs, unchanged originals and identical synthesis balanced
+PASS engine=FrayxelEngine mode=balanced size=641x359 flow=641x359 levels=5 compact=true half=false wide=false staticDiff 0 moving 5 irregular 5
+PASS engine=FrayxelEngine mode=balanced size=1280x720 flow=1280x720 levels=6 compact=true half=false wide=true staticDiff 0 moving 5 irregular 5
+PASS engine=FrayxelEngine mode=performance size=33x37 flow=33x37 levels=1 compact=false half=false wide=false staticDiff 0 moving 5 irregular 5
+PASS engine=FrayxelEngine mode=performance size=81x67 flow=41x34 levels=1 compact=false half=true wide=false staticDiff 0 moving 5 irregular 5
+PASS shared inputs, unchanged originals and identical synthesis performance
+PASS engine=FrayxelEngine mode=performance size=641x359 flow=321x180 levels=4 compact=true half=true wide=false staticDiff 0 moving 5 irregular 5
+PASS engine=FrayxelEngine mode=performance size=1280x720 flow=640x360 levels=5 compact=true half=true wide=false staticDiff 0 moving 5 irregular 5
+PASS engine=FrayxelEngine mode=performance size=1600x900 flow=640x360 levels=5 compact=true half=true wide=false staticDiff 0 moving 5 irregular 5
+PASS engine=FrayxelEngine mode=performance size=2160x900 flow=640x267 levels=4 compact=true half=true wide=false staticDiff 0 moving 5 irregular 5
+PASS engine=FrayxelEngine mode=performance size=2592x1080 flow=640x267 levels=4 compact=true half=true wide=false staticDiff 0 moving 5 irregular 5
+PASS engine=FrayxelEngine mode=performance size=3072x1280 flow=640x267 levels=4 compact=true half=true wide=false staticDiff 0 moving 5 irregular 5
+PASS engine=FrayxelEngine mode=performance size=901x1601 flow=360x639 levels=5 compact=true half=true wide=false staticDiff 0 moving 5 irregular 5
+PASS engine=FrayxelEngine mode=performance size=3440x1440 flow=640x268 levels=4 compact=true half=true wide=false staticDiff 0 moving 5 irregular 5
+PASS engine=FrayxelEngine mode=performance size=1272x530 flow=636x265 levels=4 compact=true half=true wide=false staticDiff 0 moving 5 irregular 5
+standard 0.5 978 2480 0.3943548387096774
+standard 0.33333334 990 2480 0.39919354838709675
+standard 0.6666667 962 2480 0.3879032258064516
+standard 0.23 995 2480 0.4012096774193548
+standard 0.49 977 2480 0.39395161290322583
+standard 0.76 948 2480 0.38225806451612904
+balanced 0.5 978 2480 0.3943548387096774
+balanced 0.33333334 990 2480 0.39919354838709675
+balanced 0.6666667 962 2480 0.3879032258064516
+balanced 0.23 995 2480 0.4012096774193548
+balanced 0.49 977 2480 0.39395161290322583
+balanced 0.76 948 2480 0.38225806451612904
+CAS 385 217 0.0 max linear error 0.0 median ms [15.694000059738755, 0.03404170274734497]
+CAS 385 217 0.35 max linear error 0.0043945312 median ms [0.0688750296831131, 0.03716663923114538]
+CAS 1920 1080 0.0 max linear error 0.0 median ms [1.3466250384226441, 0.4101250087842345]
+CAS 1920 1080 0.35 max linear error 0.0043945312 median ms [0.31637493520975113, 0.21524995099753141]
+CAS 3456 2234 0.0 max linear error 0.0 median ms [2.6280416641384363, 1.2112082913517952]
+CAS 3456 2234 0.35 max linear error 0.0043945312 median ms [0.7029999978840351, 0.4584583221003413]
+PASS built-in timer routing, direct video, 60Hz and external fallback
+PASS direct player display-link selection for both internal rates and external fallback
+Direct timing checks passed, including 6000 quantized pairs
+PASS manual high-refresh VSync scheduling, fixed 60 Hz and async fallback
+PASS 7200 manual 4x drawable stalls, ordered originals, bounded catch-up
+PASS 7200 manual 2x drawable stalls and late batch replacement
+PASS 10000 phase samples, original priority, backlog, stale links and fallback
+PASS prediction drawable wait replay 8.35ms, 100 inputs and expired backlog
+PASS instant backlog and 30 fps / normal-latency guards
+PASS bounded instant submit spacing at 60/100/120/144/240 Hz
+PASS catch-up keeps originals within two input intervals
+PASS 2400 instant real-frame deadlines and high refresh fallback
+PASS bounded prediction recovery and unchanged original deadlines
+PASS 12000 sustained latency observations, bounded recovery, stale and pause guards
+PASS 60 Hz timed pairs, 600 jittered deadlines and discontinuity
+PASS live output clock 21600 batches including jitter, late GPU and discontinuities
+PASS 59.94/60 Hz isolated jitter and sustained 60 fps
+PASS compressed 2x pair, sustained faster input and refresh change
+PASS long 27/37/43/46/53 fps capture patterns, refresh change and pause
+PASS compressed capture after late sample, subsequent rate change and pause
+PASS prediction cadence after capture jitter and pause
+PASS live timing, 2x hitch recovery and sustained 4x/6x
+PASS integral cadence, 128 startup phases per rate, 161280 pairs
+PASS fractional rates, seek, invalid timestamps and refresh resets
+Window SDR 79 93 flip false max byte error 0
+Window SDR 79 93 flip true max byte error 0
+Window SDR 1920 1080 flip false max byte error 0
+Window SDR 1920 1080 flip true max byte error 0
+Window SDR 3072 1728 flip false max byte error 0
+Window SDR 3072 1728 flip true max byte error 0
+PASS video false prediction false cuts 15 held slots 0 unchanged five-frame history
+PASS video true prediction false cuts 15 held slots 45 unchanged five-frame history
+PASS video false prediction true cuts 15 held slots 0 unchanged five-frame history
+PASS video false prediction true cuts 15 held slots 0 unchanged five-frame history
+PASS scaled CAS 1706 960 2560 1440 aspect fit, orientation, channels and black bars
+PASS scaled CAS 1280 720 1920 1200 aspect fit, orientation, channels and black bars
+PASS scaled CAS 720 960 1201 1500 aspect fit, orientation, channels and black bars
+PASS scaled CAS 800 600 1920 1080 aspect fit, orientation, channels and black bars
+PASS scaled CAS 961 541 961 541 aspect fit, orientation, channels and black bars
+Overlay geometry, motion settling, Mission Control behavior and occlusion checks passed
+PASS Metal corner alpha, interior pixels, fullscreen and small windows
+PASS scaled linear CAS 1920 1080 2560 1440 0.0 samples 103124 maximum error 0.00038604259614682945
+PASS scaled linear CAS 1920 1080 2560 1440 0.35 samples 103124 maximum error 0.00038604259614682945
+PASS scaled linear CAS 1920 1080 2560 1440 1.0 samples 103124 maximum error 0.00038604259614682945
+PASS scaled linear CAS 1280 720 1920 1200 0.0 samples 64220 maximum error 0.00038604259614682945
+PASS scaled linear CAS 1280 720 1920 1200 0.35 samples 64220 maximum error 0.00038604259614682945
+PASS scaled linear CAS 1280 720 1920 1200 1.0 samples 64220 maximum error 0.00038604259614682945
+PASS scaled linear CAS 720 960 1201 1500 0.0 samples 49796 maximum error 0.00038604259614682945
+PASS scaled linear CAS 720 960 1201 1500 0.35 samples 49796 maximum error 0.00038604259614682945
+PASS scaled linear CAS 720 960 1201 1500 1.0 samples 49796 maximum error 0.00038604259614682945
+PASS scaled linear CAS 800 600 1920 1080 0.0 samples 57229 maximum error 0.00038604259614682945
+PASS scaled linear CAS 800 600 1920 1080 0.35 samples 57229 maximum error 0.00038604259614682945
+PASS scaled linear CAS 800 600 1920 1080 1.0 samples 57229 maximum error 0.00038604259614682945
+PASS scaled linear CAS 1920 1080 780 520 0.0 samples 10792 maximum error 0.00038604259614682945
+PASS scaled linear CAS 1920 1080 780 520 0.35 samples 10792 maximum error 0.00038604259614682945
+PASS scaled linear CAS 1920 1080 780 520 1.0 samples 10792 maximum error 0.00038604259614682945
+integer pair counts 120 of 120
+PASS elapsed timing
+shift -8 Optional(-8)
+pan maximum channel error 0
+shift 8 Optional(8)
+pan maximum channel error 0
+PASS rigid pan both directions and unrelated negative
+PASS engine=FrayxelEngine mode=standard size=1280x720 flow=1280x720 levels=6 compact=false half=false wide=true
+PASS engine=FrayxelEngine mode=balanced size=1280x720 flow=1280x720 levels=6 compact=true half=false wide=true
+PASS engine=FrayxelEngine mode=performance size=1280x720 flow=640x360 levels=5 compact=true half=true wide=false
+PASS stale cleanup, successor composition and invalidation standard
+standard pairs 80 cached batch exact 240 single exact 240 single different 0 max byte delta 0
+PASS stale cleanup, successor composition and invalidation balanced
+balanced pairs 80 cached batch exact 240 single exact 240 single different 0 max byte delta 0
+PASS stale cleanup, successor composition and invalidation performance
+PASS stale cleanup, successor composition and invalidation standard
+standard pairs 80 cached batch exact 240 single exact 240 single different 0 max byte delta 0
+PASS stale cleanup, successor composition and invalidation balanced
+balanced pairs 80 cached batch exact 240 single exact 240 single different 0 max byte delta 0
+PASS stale cleanup, successor composition and invalidation performance
+fps,phase,kind,MAE,badPct,HUD
+30,0,hold,3.94454,3.36978,0.00000
+30,0,fxfg,1.20319,0.76889,0.00001
+30,0,predict,0.98342,0.93748,0.00000
+30,1,hold,2.16828,1.88260,0.00000
+30,1,fxfg,1.24665,0.74369,0.00001
+30,1,predict,0.54860,0.54714,0.00000
+30,2,hold,4.04632,3.44520,0.00000
+30,2,fxfg,1.12954,0.84791,0.00002
+30,2,predict,0.96914,0.93491,0.00000
+30,3,hold,5.61904,4.78155,0.00000
+30,3,fxfg,1.23339,0.71508,0.00001
+30,3,predict,1.43252,1.33037,0.00000
+60,0,hold,2.16828,1.88260,0.00000
+60,0,fxfg,0.54950,0.43679,0.00001
+60,0,predict,0.45887,0.48933,0.00000
+60,1,hold,2.16828,1.88260,0.00000
+60,1,fxfg,0.54950,0.43679,0.00001
+60,1,predict,0.45887,0.48933,0.00000
+PASS quick-interp hover policy, placement and visibility state machine
+PASS video 720p low load, per-app recall
+PASS video preset wiring, 960p balanced and native standard, scoped recall
+PASS prediction default, VSync menu, app recall and separate game/card profiles
+PASS profiles, scoped mode, detail, pacer, multiplier, filter, favorites and advanced layout
+PASS foreground PID, z-order, hidden and missing windows, wrapper identities, system window exclusion, context menu favorite/hide
+PASS Carbon registration, duplicate prevention, conflict rollback, disable and reset
+PASS bottom controls preference, independent stats and details availability
+PASS settings, statistics, native menu shortcuts and run/pause UI states
+PASS status menu pause, resume and stop with bottom controls hidden
+PASS welcome guide window and permission status view
+All regression suites completed</pre><h2>主表核验</h2><pre>PASS 256 runs {(&#x27;cross&#x27;, 120): 63, (&#x27;cross&#x27;, 60): 63, (&#x27;field&#x27;, 120): 53, (&#x27;field&#x27;, 60): 57, (&#x27;stress&#x27;, 120): 8, (&#x27;stress&#x27;, 60): 8, (&#x27;endurance&#x27;, 120): 2, (&#x27;endurance&#x27;, 60): 2}
+Worker hashes {&#x27;Air&#x27;: &#x27;6daa9f4d9628358ac8b8254570e42fc61b38bfd5e06bfa9c7951dd067246215f&#x27;, &#x27;Final&#x27;: &#x27;5f2e438a5ac7b3093bbace9e1a18f4a6ef28e2956493bba843fbb50d6df0a0a1&#x27;, &#x27;Max&#x27;: &#x27;4e8c3b22bf7e63675ec58e130c8b87a60bf1f82cce1c2988d056af63343ff8cc&#x27;}
+(&#x27;control&#x27;, &#x27;1584x892&#x27;, &#x27;3072x1730&#x27;) 8
+(&#x27;game&#x27;, &#x27;1584x892&#x27;, &#x27;3072x1730&#x27;) 16
+(&#x27;input&#x27;, &#x27;1584x892&#x27;, &#x27;3072x1730&#x27;) 16
+(&#x27;lite&#x27;, &#x27;1268x714&#x27;, &#x27;3072x1730&#x27;) 16
+(&#x27;load&#x27;, &#x27;1584x892&#x27;, &#x27;3072x1730&#x27;) 4
+(&#x27;load&#x27;, &#x27;1704x958&#x27;, &#x27;3072x1730&#x27;) 4
+(&#x27;loadlite&#x27;, &#x27;1268x714&#x27;, &#x27;3072x1730&#x27;) 4
+(&#x27;loadlite&#x27;, &#x27;1278x720&#x27;, &#x27;3072x1730&#x27;) 4
+(&#x27;long&#x27;, &#x27;1584x892&#x27;, &#x27;3072x1730&#x27;) 4
+(&#x27;manual&#x27;, &#x27;1704x958&#x27;, &#x27;3072x1730&#x27;) 18
+(&#x27;media&#x27;, &#x27;1704x958&#x27;, &#x27;3072x1730&#x27;) 10
+(&#x27;media&#x27;, &#x27;1920x1080&#x27;, &#x27;2560x1440&#x27;) 9
+(&#x27;media&#x27;, &#x27;原帧直出&#x27;, &#x27;2560x1440&#x27;) 1
+(&#x27;odd&#x27;, &#x27;1584x892&#x27;, &#x27;3072x1730&#x27;) 12
+(&#x27;r1&#x27;, &#x27;1584x892&#x27;, &#x27;3072x1730&#x27;) 18
+(&#x27;r1&#x27;, &#x27;1704x958&#x27;, &#x27;3072x1730&#x27;) 18
+(&#x27;r1&#x27;, &#x27;1920x1080&#x27;, &#x27;2560x1440&#x27;) 6
+(&#x27;r2&#x27;, &#x27;1584x892&#x27;, &#x27;3072x1730&#x27;) 18
+(&#x27;r2&#x27;, &#x27;1704x958&#x27;, &#x27;3072x1730&#x27;) 18
+(&#x27;r2&#x27;, &#x27;1920x1080&#x27;, &#x27;2560x1440&#x27;) 6
+(&#x27;r3&#x27;, &#x27;1584x892&#x27;, &#x27;3072x1730&#x27;) 18
+(&#x27;r3&#x27;, &#x27;1704x958&#x27;, &#x27;3072x1730&#x27;) 18
+(&#x27;r3&#x27;, &#x27;1920x1080&#x27;, &#x27;2560x1440&#x27;) 6
+(&#x27;vidlite&#x27;, &#x27;1278x720&#x27;, &#x27;3072x1730&#x27;) 4
+Presentation order 30 original order exceptions
+Matched events 940 / 940
+256 traces and 24 non-overlapping 30 s windows checked
+60 helperCPU50 21 2.3 3.2 -0.03 -0.2452 0.0 -1.5775
+60 WindowServerCPU50 21 44.3 53.7 0.0009 0.0 0.1088 0.5551
+60 systemCPU50 21 215.9 269.0 0.0495 0.0 0.2426 0.4748
+120 helperCPU50 21 2.1 2.7 -0.033 -0.641 0.0 0.0719
+120 WindowServerCPU50 21 48.4 55.8 -0.0011 -0.3518 0.1674 1.2423
+120 systemCPU50 21 216.5 255.2 0.0 -0.1947 0.1878 0.4222
+</pre><h2>追加核验</h2><pre>PASS 36 supplementary rounds audited offline
+field/manual-Final-120-clipmontage24-x3-24 repeat True 8
+field/manual-Final-60-clipmontage24-x3-24 repeat True 6
+field/media-Final-120-clipmontage24-video-24 backward True 2
+field/media-Final-120-clipmontage24-video-24 repeat True 9
+field/media-Final-60-clipmontage24-video-24 repeat True 4
+field/media-Final-60-clipmontage24-video-24 backward True 1
+Counter({(&#x27;field&#x27;, &#x27;repeat&#x27;, True): 27, (&#x27;field&#x27;, &#x27;backward&#x27;, True): 3})
+</pre><h2>画质</h2><pre>game
+Air 2400 {&#x27;mae&#x27;: 1.06958, &#x27;badPct&#x27;: 0.899889, &#x27;staticBadPct&#x27;: 0.275922, &#x27;temporalMAE&#x27;: 1.074398, &#x27;gpu95&#x27;: 0.7668}
+Max 2400 {&#x27;mae&#x27;: 1.051961, &#x27;badPct&#x27;: 0.895223, &#x27;staticBadPct&#x27;: 0.258716, &#x27;temporalMAE&#x27;: 1.054857, &#x27;gpu95&#x27;: 0.802065}
+Final 2400 {&#x27;mae&#x27;: 1.051961, &#x27;badPct&#x27;: 0.895223, &#x27;staticBadPct&#x27;: 0.258716, &#x27;temporalMAE&#x27;: 1.054857, &#x27;gpu95&#x27;: 0.795045}
+mae better/tie/worse 12 0 0 -0.034122 -0.001051
+badPct better/tie/worse 9 0 3 -0.021783 0.043526
+staticBadPct better/tie/worse 12 0 0 -0.036703 -0.003147
+temporalMAE better/tie/worse 12 0 0 -0.046146 -0.001051
+video
+Air 5940 {&#x27;mae&#x27;: 1.843171, &#x27;badPct&#x27;: 1.060227, &#x27;staticBadPct&#x27;: 0.590455, &#x27;temporalMAE&#x27;: 2.325197, &#x27;gpu95&#x27;: 2.006309}
+Max 5940 {&#x27;mae&#x27;: 1.817703, &#x27;badPct&#x27;: 1.037325, &#x27;staticBadPct&#x27;: 0.403485, &#x27;temporalMAE&#x27;: 2.305778, &#x27;gpu95&#x27;: 2.052346}
+Final 5940 {&#x27;mae&#x27;: 1.817703, &#x27;badPct&#x27;: 1.037325, &#x27;staticBadPct&#x27;: 0.403485, &#x27;temporalMAE&#x27;: 2.305778, &#x27;gpu95&#x27;: 2.075413}
+mae better/tie/worse 8 6 4 -0.102713 0.000334
+badPct better/tie/worse 6 7 5 -0.0878 0.000367
+staticBadPct better/tie/worse 14 4 0 -0.86218 0.0
+temporalMAE better/tie/worse 8 6 4 -0.102713 0.000129
+game2
+Air 2400 {&#x27;mae&#x27;: 0.728098, &#x27;badPct&#x27;: 0.593945, &#x27;staticBadPct&#x27;: 0.163192, &#x27;temporalMAE&#x27;: 0.839599, &#x27;gpu95&#x27;: 1.137245}
+Max 2400 {&#x27;mae&#x27;: 0.728098, &#x27;badPct&#x27;: 0.593945, &#x27;staticBadPct&#x27;: 0.163192, &#x27;temporalMAE&#x27;: 0.839599, &#x27;gpu95&#x27;: 0.95814}
+Final 2400 {&#x27;mae&#x27;: 0.728098, &#x27;badPct&#x27;: 0.593945, &#x27;staticBadPct&#x27;: 0.163192, &#x27;temporalMAE&#x27;: 0.839599, &#x27;gpu95&#x27;: 0.940415}
+mae better/tie/worse 0 12 0 0.0 0.0
+badPct better/tie/worse 0 12 0 0.0 0.0
+staticBadPct better/tie/worse 0 12 0 0.0 0.0
+temporalMAE better/tie/worse 0 12 0 0.0 0.0
+identical quality metrics 19080
+</pre><h2>原帧时间戳</h2><pre>field/manual-Final-120-clipmontage24-x3-24 repeat True 8
+field/manual-Final-60-clipmontage24-x3-24 repeat True 6
+field/media-Final-120-clipmontage24-video-24 backward True 2
+field/media-Final-120-clipmontage24-video-24 repeat True 9
+field/media-Final-60-clipmontage24-video-24 repeat True 4
+field/media-Final-60-clipmontage24-video-24 backward True 1
+Counter({(&#x27;field&#x27;, &#x27;repeat&#x27;, True): 27, (&#x27;field&#x27;, &#x27;backward&#x27;, True): 3})
+</pre></main><footer>FrameGlide Predict 2.0.14　·　2026-12-30　·　<a href="index.html">性能首页</a>　·　<a href="catalog.html">数据目录</a>　·　<a href="https://github.com/lrylnx/WindowInterp-Releases">GitHub</a></footer></body></html>

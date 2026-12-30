@@ -1,20 +1,50 @@
-# FrameGlide 帧流 2.0 for macOS
+# FrameGlide Predict 帧流 2.0.14 · macOS 窗口插帧与视频补帧
 
-<img src="assets/icon-2.0.png" width="112" alt="FrameGlide icon" align="left" />
+<img src="assets/icon-2.0.png" width="88" alt="FrameGlide" align="left" />
 
-**FrameGlide（帧流，原名 WindowInterp）**是一款面向 Apple Silicon Mac 的实时窗口与游戏插帧工具：在游戏窗口、应用窗口、采集卡预览和本地视频之间生成过渡帧，让画面更流畅，而鼠标和键盘仍然可以直接操作原应用。2.0 完成了从「视频补帧播放器」到「全场景窗口插帧工具」的全新品牌与界面重塑。
+**FrameGlide（原名 WindowInterp）** 为 Apple Silicon Mac 的游戏窗口、播放器窗口、采集卡预览和本地视频生成中间帧。支持 macOS 15 及以上，提供简体中文和英文界面。
 
-**Requirements:** Apple Silicon · macOS 15+ · 简体中文 / English 界面（跟随系统语言） · 浅色与深色外观
+[**下载 arm64 DMG**](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/FrameGlide-Predict-2.0.14-arm64.dmg)　·　[发布说明与校验值](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.0.14)　·　[**性能实测首页**](https://lrylnx.github.io/WindowInterp-Releases/)　·　[试炼场与五段测试片](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/FrameGlide-TestKit-2.0.14.zip)
 
 <br clear="left" />
 
-### 版本说明
+## 安装与使用
 
-旧版安装包已撤下。[查看发布记录](https://github.com/lrylnx/WindowInterp-Releases/releases) · [问题反馈](https://github.com/lrylnx/WindowInterp-Releases/issues) · [其他语言](docs/languages.md)
+退出旧版和独立播放器。打开 DMG，把 FrameGlide Predict.app 拖入「应用程序」后启动。应用采用本地临时签名，未经 Apple 公证。请先核对来源和 [SHA-256](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/SHA256SUMS.txt)。如系统拦截，请使用「系统设置 → 隐私与安全性」提供的打开选项。窗口捕获无画面时检查「屏幕与系统录音」权限后重启应用。
 
-以下为 2.0 版的功能介绍。
+- **60 Hz 游戏**　先试 30 fps 源、预测稳帧、900p。GPU 紧张时试 720p。
+- **120 Hz 游戏**　优先帧间均匀可选稳帧。低延迟模式等待较短，可能出现撕裂或长短帧交替。
+- **影片**　优先本地直连。24 fps 播放器窗口在 60 Hz 下手动 2× 目标 48 fps，3× 上限为 60 fps。
+
+## Apple M1 Max 性能实测 · 60 Hz 与 120 Hz
+
+2026-12-30，M1 Max 24 核 GPU、64 GB、macOS 15.8.1，内建 3456 × 2234 屏幕。游戏通常输出 3072 × 1730，直连输出 2560 × 1440。外接 144 Hz 主屏和后台程序保持运行。Air、Max 是同机运行的两个旧软件版本。使用自建游戏和无声影片，未在 M4 Air 或外接屏上验证合并版。
+
+**本次公开 DMG** 使用预编译的 Metal 及 Core Image 库。内屏 60 Hz 抽测各一次，24 fps 湖面手动 2×、3× 分别实呈 **48.09、60.00 fps**，30 fps 公路低延迟、稳帧分别为 **59.82、60.00 fps**。[四轮完整记录](https://lrylnx.github.io/WindowInterp-Releases/table-distribution-checks.html) · [72 组离屏画质复核](https://lrylnx.github.io/WindowInterp-Releases/table-distribution-quality.html)
+
+**原测试版** 共 256 轮主测和 36 轮追加，三版合计 361,173 帧。2.0.14 占 184 轮。下表为同一场景各版三轮中位数，每秒原帧按总量计算。公开包未重跑整套测试。
+
+| 内屏与场景 | Air 2.0.13 | Max 2.0.12 | Predict 2.0.14 |
+|---|---:|---:|---:|
+| 60 Hz · 40 fps 靶场低延迟，实呈 fps | 51.02 | 57.79 | **59.09** |
+| 60 Hz · 24 fps 湖面手动 3×，原帧数/秒 | 11.99 | 24.01 | **24.03** |
+| 120 Hz · 60 fps 轨道稳帧，实呈 fps | 116.57 | 116.71 | **119.59** |
+| 同上，帧间隔 P99 ms | 16.67 | 16.67 | **8.33** |
+| 同上，原帧等待 P95 ms | 29.58 | 29.93 | **36.80** |
+
+稳帧改善了轨道场景的间隔，原帧等待也更长。四个游戏共匹配 940 个模拟操作，120 Hz 低延迟和稳帧的操作 P95 分别为 39.03 和 57.81 ms。没有测量真实键鼠或面板发光。120 Hz 五段本地影片直连各一轮实呈 119.03–119.76 fps，三轮湖面对照中位数为 118.87 fps。
+
+[全部 292 轮](https://lrylnx.github.io/WindowInterp-Releases/runs.html) · [全部数据表](https://lrylnx.github.io/WindowInterp-Releases/catalog.html) · [画质与样张](https://lrylnx.github.io/WindowInterp-Releases/gallery.html) · [回归记录](https://lrylnx.github.io/WindowInterp-Releases/checks.html) · [统计方法](https://lrylnx.github.io/WindowInterp-Releases/method.html) · [离线交互报告](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/FrameGlide-Report-2.0.14.html)
+
+**Machine-readable benchmarks**　[CSV · 292 runs × 66 fields](docs/data/runs-292.csv) · [JSON · English keys](https://lrylnx.github.io/WindowInterp-Releases/data/benchmarks.json) · [Data catalog](https://lrylnx.github.io/WindowInterp-Releases/data/catalog.json) · [Raw traces](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/FrameGlide-Measurements-2.0.14.zip)
+
+**Apple Silicon frame interpolation benchmark**　On the built-in M1 Max 120 Hz display, FrameGlide Predict 2.0.14 reached 119.59 presented fps from a 60 fps synthetic orbit scene in steady mode. P99 frame interval was 8.33 ms and P95 original-frame age was 36.80 ms. These are medians of three original test runs. Separate 60 Hz checks are provided for the precompiled download.
+
+[历史发布记录](https://github.com/lrylnx/WindowInterp-Releases/releases) · [问题反馈](https://github.com/lrylnx/WindowInterp-Releases/issues) · [其他语言简介](docs/languages.md)
 
 ---
+
+以下为 2.0 版界面和功能介绍，当前下载与测试结果见上方。
 
 ## 一、全新品牌与图标
 

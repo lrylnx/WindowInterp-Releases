@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>主测试、追加复测与后台负载 · max-build62-63 | FrameGlide Predict 2.0.14 · WindowInterp</title>
+<meta name="description" content="主测试、追加复测与后台负载 · max-build62-63 · FrameGlide Predict 帧流 2.0.14 · Apple M1 Max 24 核 GPU、64 GB、macOS 15.8.1 内屏 60 Hz / 120 Hz 游戏插帧与视频补帧实测。"><link rel="canonical" href="https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-max-build62-63.html"><link rel="stylesheet" href="style.css"></head><body><header><nav><a href="index.html">FrameGlide　帧流</a><a href="index.html#compare">性能对照</a><a href="runs.html">292 轮明细</a><a href="gallery.html">画质样张</a><a href="catalog.html">全部数据</a><a href="method.html">测法</a><a href="https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.0.14">下载</a></nav></header><main><div class="eyebrow">WINDOWINTERP　/　APPLE SILICON　/　BUILD 67</div><h1>主测试、追加复测与后台负载 · max-build62-63</h1><p>相同轮次会在多张表中出现，请按 run 或原始文件前缀关联。 空值显示为横线。宽表可左右滚动。</p><p><a href="data/bench/metrics/max-build62-63.csv">下载 CSV</a>　·　24 行　·　<a href="method.html">字段和统计方法</a></p><div class="scroll" tabindex="0"><table><thead><tr><th>panel</th><th>scene</th><th>mode</th><th>source</th><th>version</th><th>runs</th><th>fps</th><th>gap99</th><th>age95</th><th>missOrig</th><th>long</th></tr></thead><tbody>
+<tr><td>120</td><td>cliplake24</td><td>x2</td><td>24</td><td>ab-baseline</td><td>2</td><td>48.016</td><td>37.5</td><td>47.4575</td><td>0</td><td>356</td></tr>
+<tr><td>120</td><td>cliplake24</td><td>x3</td><td>24</td><td>ab-baseline</td><td>2</td><td>69.8875</td><td>33.333</td><td>60.5825</td><td>47</td><td>370</td></tr>
+<tr><td>60</td><td>cliplake24</td><td>x2</td><td>24</td><td>ab-baseline</td><td>2</td><td>47.1345</td><td>50.0</td><td>62.778</td><td>23</td><td>33</td></tr>
+<tr><td>60</td><td>cliplake24</td><td>x3</td><td>24</td><td>ab-baseline</td><td>2</td><td>23.9925</td><td>66.667</td><td>40.4845</td><td>0</td><td>587</td></tr>
+<tr><td>120</td><td>cliplake24</td><td>x2</td><td>24</td><td>src</td><td>2</td><td>48.0075</td><td>25.0</td><td>77.795</td><td>0</td><td>5</td></tr>
+<tr><td>120</td><td>cliplake24</td><td>x3</td><td>24</td><td>src</td><td>2</td><td>72.0</td><td>25.0</td><td>83.962</td><td>0</td><td>72</td></tr>
+<tr><td>60</td><td>cliplake24</td><td>x2</td><td>24</td><td>src</td><td>2</td><td>47.9625</td><td>41.6665</td><td>82.3895</td><td>0</td><td>20</td></tr>
+<tr><td>60</td><td>cliplake24</td><td>x3</td><td>24</td><td>src</td><td>2</td><td>60.0</td><td>16.667</td><td>97.66</td><td>0</td><td>0</td></tr>
+<tr><td>120</td><td>pass</td><td>predict</td><td>60</td><td>ab-baseline</td><td>2</td><td>111.888</td><td>22.873</td><td>18.893</td><td>0</td><td>605</td></tr>
+<tr><td>120</td><td>pass</td><td>sync</td><td>60</td><td>ab-baseline</td><td>2</td><td>109.7075</td><td>16.667</td><td>33.743</td><td>0</td><td>305</td></tr>
+<tr><td>120</td><td>range</td><td>predict</td><td>60</td><td>ab-baseline</td><td>2</td><td>114.9155</td><td>22.971</td><td>21.0545</td><td>0</td><td>508</td></tr>
+<tr><td>120</td><td>range</td><td>sync</td><td>60</td><td>ab-baseline</td><td>2</td><td>108.147</td><td>16.667</td><td>33.29</td><td>0</td><td>362</td></tr>
+<tr><td>60</td><td>pass</td><td>predict</td><td>30</td><td>ab-baseline</td><td>2</td><td>59.642</td><td>33.333</td><td>25.816</td><td>0</td><td>244</td></tr>
+<tr><td>60</td><td>pass</td><td>sync</td><td>30</td><td>ab-baseline</td><td>2</td><td>59.902</td><td>16.667</td><td>45.2675</td><td>0</td><td>3</td></tr>
+<tr><td>60</td><td>range</td><td>predict</td><td>30</td><td>ab-baseline</td><td>2</td><td>56.3485</td><td>52.07</td><td>33.263</td><td>0</td><td>318</td></tr>
+<tr><td>60</td><td>range</td><td>sync</td><td>30</td><td>ab-baseline</td><td>2</td><td>58.268</td><td>33.333</td><td>44.9485</td><td>0</td><td>45</td></tr>
+<tr><td>120</td><td>pass</td><td>predict</td><td>60</td><td>src</td><td>2</td><td>112.7765</td><td>21.245</td><td>18.6075</td><td>0</td><td>581</td></tr>
+<tr><td>120</td><td>pass</td><td>sync</td><td>60</td><td>src</td><td>2</td><td>108.4335</td><td>16.667</td><td>34.8405</td><td>0</td><td>352</td></tr>
+<tr><td>120</td><td>range</td><td>predict</td><td>60</td><td>src</td><td>2</td><td>112.998</td><td>22.7255</td><td>21.374</td><td>0</td><td>520</td></tr>
+<tr><td>120</td><td>range</td><td>sync</td><td>60</td><td>src</td><td>2</td><td>108.365</td><td>16.667</td><td>34.51</td><td>0</td><td>353</td></tr>
+<tr><td>60</td><td>pass</td><td>predict</td><td>30</td><td>src</td><td>2</td><td>59.5165</td><td>42.0625</td><td>22.5765</td><td>0</td><td>251</td></tr>
+<tr><td>60</td><td>pass</td><td>sync</td><td>30</td><td>src</td><td>2</td><td>59.87</td><td>16.667</td><td>52.3235</td><td>0</td><td>4</td></tr>
+<tr><td>60</td><td>range</td><td>predict</td><td>30</td><td>src</td><td>2</td><td>56.954</td><td>52.4045</td><td>31.493</td><td>0</td><td>388</td></tr>
+<tr><td>60</td><td>range</td><td>sync</td><td>30</td><td>src</td><td>2</td><td>59.3155</td><td>25.0</td><td>42.533</td><td>0</td><td>19</td></tr></tbody></table></div></main><footer>FrameGlide Predict 2.0.14　·　2026-12-30　·　<a href="index.html">性能首页</a>　·　<a href="catalog.html">数据目录</a>　·　<a href="https://github.com/lrylnx/WindowInterp-Releases">GitHub</a></footer></body></html>

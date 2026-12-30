@@ -1,0 +1,534 @@
+[
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "cross-cpu",
+  "rows": 655,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/cross-cpu.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-cross-cpu.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "endurance-cpu",
+  "rows": 245,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/endurance-cpu.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-endurance-cpu.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "field-cpu",
+  "rows": 641,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/field-cpu.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-field-cpu.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "fractional-cpu",
+  "rows": 200,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/fractional-cpu.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-fractional-cpu.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "air-pairs",
+  "rows": 16,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/air-pairs.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-air-pairs.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "air-vs-early-max",
+  "rows": 28,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/air-vs-early-max.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-air-vs-early-max.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "后台负载高低配对",
+  "rows": 126,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/background-pairs.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-background-pairs.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "后台负载变化与性能",
+  "rows": 6,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/background-summary.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-background-summary.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "126 轮同机轮换",
+  "rows": 126,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/cross.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-cross.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "连续运行 30 秒分段",
+  "rows": 24,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/endurance-30s.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-endurance-30s.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "四轮连续测试",
+  "rows": 4,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/endurance.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-endurance.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "后台进程、热状态与稳态帧数",
+  "rows": 8,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/environment.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-environment.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "940 个模拟操作事件与时间戳",
+  "rows": 940,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/events.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-events.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "扩展场景分组",
+  "rows": 56,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/field-groups.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-field-groups.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "110 轮扩展场景",
+  "rows": 110,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/field.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-field.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "追加复测分组",
+  "rows": 12,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/fractional-summary.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-fractional-summary.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "36 轮追加复测",
+  "rows": 36,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/fractional.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-fractional.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "同版引擎跨日对照",
+  "rows": 14,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/history-match.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-history-match.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "max-build62-63",
+  "rows": 24,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/max-build62-63.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-max-build62-63.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "30 条切镜持帧核查",
+  "rows": 30,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/original-timestamps.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-original-timestamps.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "三版本离屏画质加权数据",
+  "rows": 15,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/quality-mean.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-quality-mean.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "256 轮主表",
+  "rows": 256,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/runs.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-runs.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "额外 GPU 负载",
+  "rows": 16,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/stress.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-stress.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "首帧、最慢 1% 和长间隔",
+  "rows": 256,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/tail.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-tail.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "三版分组统计",
+  "rows": 42,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/three-way.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-three-way.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "三版轮换 · 中文汇总",
+  "rows": 42,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/%E4%B8%89%E7%89%88%E5%AF%B9%E7%85%A7.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-comparison-cn.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "四种刷新率与模式组合的模拟事件延迟",
+  "rows": 4,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/metrics/%E6%93%8D%E4%BD%9C%E5%BB%B6%E8%BF%9F.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-metrics-input-cn.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "load-Final-120-cliplake24-x3-24.load",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress/load-Final-120-cliplake24-x3-24.load.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-load-Final-120-cliplake24-x3-24-load.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "load-Final-120-clipmatch30-video-30.load",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress/load-Final-120-clipmatch30-video-30.load.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-load-Final-120-clipmatch30-video-30-load.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "load-Final-120-orbit-sync-60.load",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress/load-Final-120-orbit-sync-60.load.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-load-Final-120-orbit-sync-60-load.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "load-Final-120-pass-predict-60.load",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress/load-Final-120-pass-predict-60.load.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-load-Final-120-pass-predict-60-load.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "load-Final-60-cliplake24-x3-24.load",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress/load-Final-60-cliplake24-x3-24.load.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-load-Final-60-cliplake24-x3-24-load.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "load-Final-60-clipmatch30-video-30.load",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress/load-Final-60-clipmatch30-video-30.load.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-load-Final-60-clipmatch30-video-30-load.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "load-Final-60-orbit-sync-30.load",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress/load-Final-60-orbit-sync-30.load.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-load-Final-60-orbit-sync-30-load.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "load-Final-60-pass-predict-30.load",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress/load-Final-60-pass-predict-30.load.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-load-Final-60-pass-predict-30-load.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "loadlite-Final-120-cliplake24-x3-24.load",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress/loadlite-Final-120-cliplake24-x3-24.load.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-loadlite-Final-120-cliplake24-x3-24-load.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "loadlite-Final-120-clipmatch30-video-30.load",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress/loadlite-Final-120-clipmatch30-video-30.load.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-loadlite-Final-120-clipmatch30-video-30-load.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "loadlite-Final-120-orbit-sync-60.load",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress/loadlite-Final-120-orbit-sync-60.load.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-loadlite-Final-120-orbit-sync-60-load.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "loadlite-Final-120-pass-predict-60.load",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress/loadlite-Final-120-pass-predict-60.load.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-loadlite-Final-120-pass-predict-60-load.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "loadlite-Final-60-cliplake24-x3-24.load",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress/loadlite-Final-60-cliplake24-x3-24.load.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-loadlite-Final-60-cliplake24-x3-24-load.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "loadlite-Final-60-clipmatch30-video-30.load",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress/loadlite-Final-60-clipmatch30-video-30.load.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-loadlite-Final-60-clipmatch30-video-30-load.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "loadlite-Final-60-orbit-sync-30.load",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress/loadlite-Final-60-orbit-sync-30.load.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-loadlite-Final-60-orbit-sync-30-load.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "loadlite-Final-60-pass-predict-30.load",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress/loadlite-Final-60-pass-predict-30.load.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-loadlite-Final-60-pass-predict-30-load.html"
+ },
+ {
+  "category": "主测试、追加复测与后台负载",
+  "title": "stress-cpu",
+  "rows": 96,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/bench/stress-cpu.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-bench-stress-cpu.html"
+ },
+ {
+  "category": "预编译公开版",
+  "title": "预编译版画质复核",
+  "rows": 72,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/distribution/quality.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-distribution-quality.html"
+ },
+ {
+  "category": "预编译公开版",
+  "title": "预编译公开版四轮内屏抽测",
+  "rows": 4,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/distribution/%E5%AE%9E%E6%B5%8B.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-distribution-checks.html"
+ },
+ {
+  "category": "Air 与 Max 历史记录",
+  "title": "Air-compare",
+  "rows": 50,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/history/Air-compare.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-history-Air-compare.html"
+ },
+ {
+  "category": "Air 与 Max 历史记录",
+  "title": "Air-directCompare",
+  "rows": 6,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/history/Air-directCompare.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-history-Air-directCompare.html"
+ },
+ {
+  "category": "Air 与 Max 历史记录",
+  "title": "Air-finalRun",
+  "rows": 35,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/history/Air-finalRun.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-history-Air-finalRun.html"
+ },
+ {
+  "category": "Air 与 Max 历史记录",
+  "title": "Air-metal",
+  "rows": 18,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/history/Air-metal.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-history-Air-metal.html"
+ },
+ {
+  "category": "Air 与 Max 历史记录",
+  "title": "Air-paired",
+  "rows": 46,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/history/Air-paired.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-history-Air-paired.html"
+ },
+ {
+  "category": "Air 与 Max 历史记录",
+  "title": "Max-ab-runs",
+  "rows": 48,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/history/Max-ab-runs.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-history-Max-ab-runs.html"
+ },
+ {
+  "category": "Air 与 Max 历史记录",
+  "title": "Max-direct",
+  "rows": 10,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/history/Max-direct.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-history-Max-direct.html"
+ },
+ {
+  "category": "Air 与 Max 历史记录",
+  "title": "Max-input-runs",
+  "rows": 24,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/history/Max-input-runs.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-history-Max-input-runs.html"
+ },
+ {
+  "category": "Air 与 Max 历史记录",
+  "title": "Max-stress-runs",
+  "rows": 20,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/history/Max-stress-runs.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-history-Max-stress-runs.html"
+ },
+ {
+  "category": "Air 与 Max 历史记录",
+  "title": "Max-window-audit",
+  "rows": 84,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/history/Max-window-audit.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-history-Max-window-audit.html"
+ },
+ {
+  "category": "Air 与 Max 历史记录",
+  "title": "Max-window-runs",
+  "rows": 84,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/history/Max-window-runs.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-history-Max-window-runs.html"
+ },
+ {
+  "category": "调度及离屏回归",
+  "title": "恒定速率调度",
+  "rows": 1304,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/regression/Matrix.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-regression-Matrix.html"
+ },
+ {
+  "category": "调度及离屏回归",
+  "title": "变速调度",
+  "rows": 40,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/regression/Switch.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-regression-Switch.html"
+ },
+ {
+  "category": "调度及离屏回归",
+  "title": "抖动调度",
+  "rows": 1335,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/regression/Variations.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-regression-Variations.html"
+ },
+ {
+  "category": "调度及离屏回归",
+  "title": "离屏 GPU 微基准",
+  "rows": 2304,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/regression/speed.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-regression-speed.html"
+ },
+ {
+  "category": "完整明细和原镜像抽测",
+  "title": "全部 292 轮 · 66 个字段",
+  "rows": 292,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/runs-292.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-runs-292.html"
+ },
+ {
+  "category": "素材校验",
+  "title": "1080p 测试影片时间戳",
+  "rows": 5,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/sealed/clips.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-sealed-clips.html"
+ },
+ {
+  "category": "素材校验",
+  "title": "解包后影片时间戳",
+  "rows": 5,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/sealed/unpacked-clips.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-sealed-unpacked-clips.html"
+ },
+ {
+  "category": "完整明细和原镜像抽测",
+  "title": "原镜像三个场景抽测",
+  "rows": 3,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/smoke-original.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-smoke-original.html"
+ },
+ {
+  "category": "早期调优与未纳入试验",
+  "title": "256 轮主表",
+  "rows": 126,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/tuning/Build65/runs.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-tuning-Build65-runs.html"
+ },
+ {
+  "category": "早期调优与未纳入试验",
+  "title": "三版分组统计",
+  "rows": 42,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/tuning/Build65/three-way.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-tuning-Build65-three-way.html"
+ },
+ {
+  "category": "早期调优与未纳入试验",
+  "title": "experiments",
+  "rows": 18,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/tuning/Build66/experiments.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-tuning-Build66-experiments.html"
+ },
+ {
+  "category": "早期调优与未纳入试验",
+  "title": "routes",
+  "rows": 15,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/tuning/Build66/routes.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-tuning-Build66-routes.html"
+ },
+ {
+  "category": "早期调优与未纳入试验",
+  "title": "256 轮主表",
+  "rows": 126,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/tuning/Build66/runs.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-tuning-Build66-runs.html"
+ },
+ {
+  "category": "早期调优与未纳入试验",
+  "title": "三版分组统计",
+  "rows": 42,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/tuning/Build66/three-way.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-tuning-Build66-three-way.html"
+ },
+ {
+  "category": "早期调优与未纳入试验",
+  "title": "routes-cpu",
+  "rows": 6,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/tuning/rejects/earlyroute/routes-cpu.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-tuning-rejects-earlyroute-routes-cpu.html"
+ },
+ {
+  "category": "早期调优与未纳入试验",
+  "title": "v2",
+  "rows": 44,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/tuning/v2.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-tuning-v2.html"
+ },
+ {
+  "category": "离屏画质",
+  "title": "Air",
+  "rows": 72,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/visual/Air.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-visual-Air.html"
+ },
+ {
+  "category": "离屏画质",
+  "title": "Final",
+  "rows": 72,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/visual/Final.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-visual-Final.html"
+ },
+ {
+  "category": "离屏画质",
+  "title": "Max",
+  "rows": 72,
+  "csv": "https://lrylnx.github.io/WindowInterp-Releases/data/visual/Max.csv",
+  "html": "https://lrylnx.github.io/WindowInterp-Releases/table-visual-Max.html"
+ }
+]

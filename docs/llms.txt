@@ -1,0 +1,11 @@
+# FrameGlide Predict 2.0.14 (WindowInterp)
+
+> FrameGlide Predict 帧流 2.0.14 · Apple M1 Max 24 核 GPU、64 GB、macOS 15.8.1 内屏 60 Hz / 120 Hz 游戏插帧与视频补帧实测。 256 main runs, 36 follow-up runs, four separate tests of the precompiled distribution.
+
+- [Performance results](https://lrylnx.github.io/WindowInterp-Releases/)
+- [All 292 runs](https://lrylnx.github.io/WindowInterp-Releases/runs.html)
+- [Machine-readable data](https://lrylnx.github.io/WindowInterp-Releases/data/benchmarks.json)
+- [CSV catalog](https://lrylnx.github.io/WindowInterp-Releases/data/catalog.json)
+- [Methods and limitations](https://lrylnx.github.io/WindowInterp-Releases/method.html)
+- [Separate release package tests](https://lrylnx.github.io/WindowInterp-Releases/table-distribution-checks.html)
+- [Image quality](https://lrylnx.github.io/WindowInterp-Releases/gallery.html)
