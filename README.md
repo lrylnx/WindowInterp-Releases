@@ -1,14 +1,21 @@
-# FrameGlide Predict 帧流 2.2.5 · 通用光流更新与游戏直连
+# FrameGlide Predict 帧流 2.2.6 · 运动轮廓与通用光流更新
 
 <img src="assets/icon-2.0.png" width="88" alt="FrameGlide" align="left" />
 
 **FrameGlide（原名 WindowInterp）** 为 Apple Silicon Mac 的游戏窗口、播放器窗口、采集卡预览和本地视频生成中间帧。支持 macOS 15 及以上，提供简体中文和英文界面。
 
-[**下载 arm64 DMG**](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.2.5/FrameGlide-Predict-2.2.5-arm64.dmg)　·　[发布说明与校验值](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.2.5)　·　[**历史性能实测**](https://lrylnx.github.io/WindowInterp-Releases/)　·　[2.0.14 试炼场与测试片](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/FrameGlide-TestKit-2.0.14.zip)
+[**下载 arm64 DMG**](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.2.6/FrameGlide-Predict-2.2.6-arm64.dmg)　·　[发布说明与校验值](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.2.6)　·　[**历史性能实测**](https://lrylnx.github.io/WindowInterp-Releases/)　·　[2.0.14 试炼场与测试片](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/FrameGlide-TestKit-2.0.14.zip)
 
 <br clear="left" />
 
-## 2.2.5 通用光流更新
+## 2.2.6 · Build 81 通用光流更新
+
+- 在 FXFG 基础上引入训练式候选位移排序、运动边界及双向一致性修正，提升大位移和部分高速缩放场景的连续性。
+- 标准、平衡档的窗口插帧与本地 SDR 视频直连自动启用；无需单独的视频增强模式。性能档、低延迟游戏、预测、HDR 路径保持原有光流。
+- 本地验收版在 480 个独立合成测试场景的可见区域位移误差由 32.21 降至 24.35 px（降低约 24.4%）。37,690 组真实中间帧对照的轮廓亮度误差下降约 1%，细边错配率略升；高速缩放竖条断裂明显减少，但位置偏差、残影和动画细线变形仍可能存在。
+- M1 Max 内建 Retina 120 Hz 本地验收版短测：六段视频直连 118.33–120.00 FPS，通用窗口 119.61 FPS，P95 帧间隔约 8.33 ms。相比 Build80，新光流更消耗 GPU；个别片段仍有约 25 ms 长帧。不代表所有场景或机型均达到该表现。正式预编译 DMG 复验：4K 关键八帧与验收版逐字节一致，内屏短测实际呈现 119.70 FPS。
+
+### 历史 2.2.5 通用光流更新
 
 在 FXFG 开源光流基础上重新训练周期纹理运动校正，减少百叶窗、栏杆等重复横竖线错误匹配引起的亮斑和形变。新校正已经融入普通 FXFG，无需选择专门的视频增强模式。
 
@@ -37,7 +44,7 @@ Chrome 窗口也已验证新模型参与合成。内屏 60 Hz 下，两个 720p 
 
 ## 安装与使用
 
-退出旧版和独立播放器。打开 DMG，把 FrameGlide Predict.app 拖入「应用程序」后启动。应用采用本地临时签名，未经 Apple 公证。请先核对来源和 [SHA-256](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.2.5/SHA256SUMS.txt)。如系统拦截，请使用「系统设置 → 隐私与安全性」提供的打开选项。窗口捕获无画面时检查「屏幕与系统录音」权限后重启应用。
+退出旧版和独立播放器。打开 DMG，把 FrameGlide Predict.app 拖入「应用程序」后启动。应用采用本地临时签名，未经 Apple 公证。请先核对来源和 [SHA-256](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.2.6/SHA256SUMS.txt)。如系统拦截，请使用「系统设置 → 隐私与安全性」提供的打开选项。窗口捕获无画面时检查「屏幕与系统录音」权限后重启应用。
 
 - **60 Hz 游戏**　先试 30 fps 源、预测稳帧、900p。GPU 紧张时试 720p。
 - **120 Hz 游戏**　优先帧间均匀可选稳帧。低延迟模式等待较短，可能出现撕裂或长短帧交替。
