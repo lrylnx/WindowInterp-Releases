@@ -1,26 +1,54 @@
-# FrameGlide Predict 帧流 2.0.14 · macOS 窗口插帧与视频补帧
+# FrameGlide Predict 帧流 2.2.2 · 原生视频增强与游戏直连
 
 <img src="assets/icon-2.0.png" width="88" alt="FrameGlide" align="left" />
 
 **FrameGlide（原名 WindowInterp）** 为 Apple Silicon Mac 的游戏窗口、播放器窗口、采集卡预览和本地视频生成中间帧。支持 macOS 15 及以上，提供简体中文和英文界面。
 
-[**下载 arm64 DMG**](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/FrameGlide-Predict-2.0.14-arm64.dmg)　·　[发布说明与校验值](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.0.14)　·　[**性能实测首页**](https://lrylnx.github.io/WindowInterp-Releases/)　·　[试炼场与五段测试片](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/FrameGlide-TestKit-2.0.14.zip)
+[**下载 arm64 DMG**](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.2.2/FrameGlide-Predict-2.2.2-arm64.dmg)　·　[发布说明与校验值](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.2.2)　·　[**历史性能实测**](https://lrylnx.github.io/WindowInterp-Releases/)　·　[2.0.14 试炼场与测试片](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/FrameGlide-TestKit-2.0.14.zip)
 
 <br clear="left" />
 
+## 原生分辨率视频增强
+
+帧流 2.2.2 将 Flow v1 训练光流接入本地播放器和窗口视频。新模型结合横竖线运动估计和颗粒保留，减少镜头移动时百叶窗、栏杆和细线的错位。两条路径都支持在原始分辨率运行，已取消本地增强的 1080p 限制。
+
+| 场景 | 开启方式 |
+|---|---|
+| 本地影片 | 先在「视频 · 按屏幕时序 → 详细设置」中选「标准 · 全分辨率光流」和「原始分辨率」，再打开文件。播放时右键选「电影插帧 → 线条增强 · 保留颗粒」。选「原版」可对照。 |
+| 浏览器及播放器窗口 | 选中窗口，在「视频 · 按屏幕时序」中点「线条增强」，再开始插帧。默认使用原始分辨率，需要屏幕录制权限。 |
+| 大窗口或高刷新率屏幕 | 若播放不稳，可切到平衡档，或将处理分辨率限制到 960p、720p。窗口切回原始分辨率时仍保留增强。 |
+
+本地播放器对识别为 HDR 的文件沿用原路径。窗口采集处理系统合成的画面。密集竖栏、遮挡和快速转镜仍可能出现错位。原生处理保留输入像素尺寸，实时帧率取决于片源、芯片和当前负载。
+
+## 游戏直连
+
+在主界面或菜单栏打开「游戏直连…」，选「启动示例 · 棱镜工厂」即可试用。游戏在自己的 Metal 窗口中呈现原帧和生成帧，控制面板显示当前路径与帧数。
+
+- **A 级** 使用游戏提供的颜色、运动向量和深度。
+- **B 级** 在缺少可靠运动或深度数据时，直接使用游戏颜色纹理预测补帧。
+- **C 级** 未接入的游戏可由用户明确允许回退到普通窗口采集，需要系统录屏授权。
+
+A、B 需要游戏开发者主动集成，无需屏幕录制权限。帧流不会向任意游戏注入代码。游戏沿用低延迟算法，电影增强只用于视频。公开版面向 Apple Silicon Mac，包含原生示例，不含 Windows 实验开发组件。
+
+## 2.2.2 实测范围
+
+在 M1 Max 上，用 3840 × 2160、24 fps 的 SDR 测试文件进行窗口播放。标准和平衡两档都以 3840 × 2160 解码并运行训练光流。测试片由较小的百叶窗样片放大生成，用于验证尺寸和引擎选择。实际播放窗口小于 4K，未测全屏 4K 持续帧率。
+
+Chrome 窗口也已验证新模型参与合成。内屏 60 Hz 下，两个 720p 游戏示例的 A、B 路径短测分别约为 60.0 和 59.7 fps，原帧确认率均为 100%。这组结果仅适用于随附示例。
+
 ## 安装与使用
 
-退出旧版和独立播放器。打开 DMG，把 FrameGlide Predict.app 拖入「应用程序」后启动。应用采用本地临时签名，未经 Apple 公证。请先核对来源和 [SHA-256](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/SHA256SUMS.txt)。如系统拦截，请使用「系统设置 → 隐私与安全性」提供的打开选项。窗口捕获无画面时检查「屏幕与系统录音」权限后重启应用。
+退出旧版和独立播放器。打开 DMG，把 FrameGlide Predict.app 拖入「应用程序」后启动。应用采用本地临时签名，未经 Apple 公证。请先核对来源和 [SHA-256](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.2.2/SHA256SUMS.txt)。如系统拦截，请使用「系统设置 → 隐私与安全性」提供的打开选项。窗口捕获无画面时检查「屏幕与系统录音」权限后重启应用。
 
 - **60 Hz 游戏**　先试 30 fps 源、预测稳帧、900p。GPU 紧张时试 720p。
 - **120 Hz 游戏**　优先帧间均匀可选稳帧。低延迟模式等待较短，可能出现撕裂或长短帧交替。
 - **影片**　优先本地直连。24 fps 播放器窗口在 60 Hz 下手动 2× 目标 48 fps，3× 上限为 60 fps。
 
-## Apple M1 Max 性能实测 · 60 Hz 与 120 Hz
+## 历史测试 · 2.0.14 · Apple M1 Max 性能实测 · 60 Hz 与 120 Hz
 
 2026-12-30，M1 Max 24 核 GPU、64 GB、macOS 15.8.1，内建 3456 × 2234 屏幕。游戏通常输出 3072 × 1730，直连输出 2560 × 1440。外接 144 Hz 主屏和后台程序保持运行。Air、Max 是同机运行的两个旧软件版本。使用自建游戏和无声影片，未在 M4 Air 或外接屏上验证合并版。
 
-**本次公开 DMG** 使用预编译的 Metal 及 Core Image 库。内屏 60 Hz 抽测各一次，24 fps 湖面手动 2×、3× 分别实呈 **48.09、60.00 fps**，30 fps 公路低延迟、稳帧分别为 **59.82、60.00 fps**。[四轮完整记录](https://lrylnx.github.io/WindowInterp-Releases/table-distribution-checks.html) · [72 组离屏画质复核](https://lrylnx.github.io/WindowInterp-Releases/table-distribution-quality.html)
+**2.0.14 公开 DMG** 使用预编译的 Metal 及 Core Image 库。内屏 60 Hz 抽测各一次，24 fps 湖面手动 2×、3× 分别实呈 **48.09、60.00 fps**，30 fps 公路低延迟、稳帧分别为 **59.82、60.00 fps**。[四轮完整记录](https://lrylnx.github.io/WindowInterp-Releases/table-distribution-checks.html) · [72 组离屏画质复核](https://lrylnx.github.io/WindowInterp-Releases/table-distribution-quality.html)
 
 **原测试版** 共 256 轮主测和 36 轮追加，三版合计 361,173 帧。2.0.14 占 184 轮。下表为同一场景各版三轮中位数，每秒原帧按总量计算。公开包未重跑整套测试。
 
