@@ -1,12 +1,16 @@
-# FrameGlide Predict 帧流 2.2.2 · 原生视频增强与游戏直连
+# FrameGlide Predict 帧流 2.2.3 · 原生视频增强与游戏直连
 
 <img src="assets/icon-2.0.png" width="88" alt="FrameGlide" align="left" />
 
 **FrameGlide（原名 WindowInterp）** 为 Apple Silicon Mac 的游戏窗口、播放器窗口、采集卡预览和本地视频生成中间帧。支持 macOS 15 及以上，提供简体中文和英文界面。
 
-[**下载 arm64 DMG**](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.2.2/FrameGlide-Predict-2.2.2-arm64.dmg)　·　[发布说明与校验值](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.2.2)　·　[**历史性能实测**](https://lrylnx.github.io/WindowInterp-Releases/)　·　[2.0.14 试炼场与测试片](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/FrameGlide-TestKit-2.0.14.zip)
+[**下载 arm64 DMG**](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.2.3/FrameGlide-Predict-2.2.3-arm64.dmg)　·　[发布说明与校验值](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.2.3)　·　[**历史性能实测**](https://lrylnx.github.io/WindowInterp-Releases/)　·　[2.0.14 试炼场与测试片](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/FrameGlide-TestKit-2.0.14.zip)
 
 <br clear="left" />
+
+## 2.2.3 修复线条闪烁
+
+百叶窗、栏杆等重复纹理可能让光流把相邻线条配错，导致中间帧出现闪亮斑块。2.2.3 在合成时比较两张原帧的局部颜色变化和边缘对比度，减弱静止纹理与轻微移动区域中的异常亮度跳变。局部运动明显时，仍采用原有光流合成。
 
 ## 原生分辨率视频增强
 
@@ -38,7 +42,7 @@ Chrome 窗口也已验证新模型参与合成。内屏 60 Hz 下，两个 720p 
 
 ## 安装与使用
 
-退出旧版和独立播放器。打开 DMG，把 FrameGlide Predict.app 拖入「应用程序」后启动。应用采用本地临时签名，未经 Apple 公证。请先核对来源和 [SHA-256](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.2.2/SHA256SUMS.txt)。如系统拦截，请使用「系统设置 → 隐私与安全性」提供的打开选项。窗口捕获无画面时检查「屏幕与系统录音」权限后重启应用。
+退出旧版和独立播放器。打开 DMG，把 FrameGlide Predict.app 拖入「应用程序」后启动。应用采用本地临时签名，未经 Apple 公证。请先核对来源和 [SHA-256](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.2.3/SHA256SUMS.txt)。如系统拦截，请使用「系统设置 → 隐私与安全性」提供的打开选项。窗口捕获无画面时检查「屏幕与系统录音」权限后重启应用。
 
 - **60 Hz 游戏**　先试 30 fps 源、预测稳帧、900p。GPU 紧张时试 720p。
 - **120 Hz 游戏**　优先帧间均匀可选稳帧。低延迟模式等待较短，可能出现撕裂或长短帧交替。
