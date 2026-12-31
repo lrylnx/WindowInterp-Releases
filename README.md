@@ -1,12 +1,18 @@
-# FrameGlide Predict 帧流 2.2.6 · 运动轮廓与通用光流更新
+# FrameGlide Predict 帧流 2.2.7 · 窗口视频方向修复
 
 <img src="assets/icon-2.0.png" width="88" alt="FrameGlide" align="left" />
 
 **FrameGlide（原名 WindowInterp）** 为 Apple Silicon Mac 的游戏窗口、播放器窗口、采集卡预览和本地视频生成中间帧。支持 macOS 15 及以上，提供简体中文和英文界面。
 
-[**下载 arm64 DMG**](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.2.6/FrameGlide-Predict-2.2.6-arm64.dmg)　·　[发布说明与校验值](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.2.6)　·　[**历史性能实测**](https://lrylnx.github.io/WindowInterp-Releases/)　·　[2.0.14 试炼场与测试片](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/FrameGlide-TestKit-2.0.14.zip)
+[**下载 arm64 DMG**](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.2.7/FrameGlide-Predict-2.2.7-arm64.dmg)　·　[发布说明与校验值](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.2.7)　·　[**历史性能实测**](https://lrylnx.github.io/WindowInterp-Releases/)　·　[2.0.14 试炼场与测试片](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/FrameGlide-TestKit-2.0.14.zip)
 
 <br clear="left" />
+
+## 2.2.7 · Build 82 窗口方向修复
+
+- 修复原生尺寸 SDR 窗口插帧在部分场景中出现的上下颠倒。校正 Metal 原生显示拷贝的垂直方向，不更换光流模型、不新增独立增强模式。
+- M1 Max 内建 Retina 120 Hz：8 种模式的 101 张方向取样全部正向；3 个非对称真实视频中 118 张明确正向、0 张明确倒置、6 张不确定。原生快速路径仍正常工作。
+- 窗口短测呈现：对话片 119.78 FPS、车辆追逐 119.89 FPS、动画 118.04 FPS（P95 帧间隔均约 8.33 ms）。本地直连独立验证方向正常。短测不代表所有机型、全部片源、全场景画质或长期性能。
 
 ## 2.2.6 · Build 81 通用光流更新
 
@@ -44,7 +50,7 @@ Chrome 窗口也已验证新模型参与合成。内屏 60 Hz 下，两个 720p 
 
 ## 安装与使用
 
-退出旧版和独立播放器。打开 DMG，把 FrameGlide Predict.app 拖入「应用程序」后启动。应用采用本地临时签名，未经 Apple 公证。请先核对来源和 [SHA-256](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.2.6/SHA256SUMS.txt)。如系统拦截，请使用「系统设置 → 隐私与安全性」提供的打开选项。窗口捕获无画面时检查「屏幕与系统录音」权限后重启应用。
+退出旧版和独立播放器。打开 DMG，把 FrameGlide Predict.app 拖入「应用程序」后启动。应用采用本地临时签名，未经 Apple 公证。请先核对来源和 [SHA-256](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.2.7/SHA256SUMS.txt)。如系统拦截，请使用「系统设置 → 隐私与安全性」提供的打开选项。窗口捕获无画面时检查「屏幕与系统录音」权限后重启应用。
 
 - **60 Hz 游戏**　先试 30 fps 源、预测稳帧、900p。GPU 紧张时试 720p。
 - **120 Hz 游戏**　优先帧间均匀可选稳帧。低延迟模式等待较短，可能出现撕裂或长短帧交替。
