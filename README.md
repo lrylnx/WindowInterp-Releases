@@ -1,12 +1,21 @@
-# FrameGlide Predict 帧流 2.2.8 · 中文性能 HUD
+# FrameGlide Predict 帧流 2.3.1 · Metal 引擎优化
 
 <img src="assets/icon-2.0.png" width="88" alt="FrameGlide" align="left" />
 
 **FrameGlide（原名 WindowInterp）** 为 Apple Silicon Mac 的游戏窗口、播放器窗口、采集卡预览和本地视频生成中间帧。支持 macOS 15 及以上，提供简体中文和英文界面。
 
-[**下载 arm64 DMG**](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.2.8/FrameGlide-Predict-2.2.8-arm64.dmg)　·　[发布说明与校验值](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.2.8)　·　[**历史性能实测**](https://lrylnx.github.io/WindowInterp-Releases/)　·　[2.0.14 试炼场与测试片](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/FrameGlide-TestKit-2.0.14.zip)
+[**下载 arm64 DMG**](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.3.1/FrameGlide-Predict-2.3.1-B86-arm64.dmg)　·　[发布说明与校验值](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.3.1)　·　[**历史性能实测**](https://lrylnx.github.io/WindowInterp-Releases/)　·　[2.0.14 试炼场与测试片](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.0.14/FrameGlide-TestKit-2.0.14.zip)
 
 <br clear="left" />
+
+## 2.3.1 · Build 86 Metal 引擎优化
+
+- 默认纯 Metal：Apple Silicon SIMD 并行粗搜索和次粗搜索，保持原算法的精确候选及精修。14 个场景 224 张对齐生成帧与 Build83 逐字节一致。
+- M1 Max 同输入 720p 离屏飞行场景 GPU 命令耗时中位约 1.45 → 1.01 ms；重载实机同算法基线中约 2.53 → 2.32 ms。数据不代表每种场景均有相同比例的提升。
+- 可选「设置 → 通用 → 实验性 ANE 光流」，默认关闭，下次启动插帧生效。混合路径尚未稳定超越优化纯 Metal，不建议默认启用。
+- 原有模式、中文性能 HUD、本地视频直连和游戏直连功能保持。复杂遮挡或快速竖条等画质问题仍未完全解决。
+
+[2.3.1 发布说明](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.3.1) · [SHA256 校验](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.3.1/SHA256SUMS.txt)
 
 ## 2.2.8 · Build 83 中文性能 HUD
 
