@@ -13,7 +13,7 @@
 [![Version](https://img.shields.io/github/v/release/lrylnx/WindowInterp-Releases?style=for-the-badge&label=Latest)](https://github.com/lrylnx/WindowInterp-Releases/releases/latest)
 [![macOS](https://img.shields.io/badge/macOS-15%2B-2B3445?style=for-the-badge&logo=apple&logoColor=white)](#安装与使用)
 
-[**直接下载 2.3.1 · Build 86**](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.3.1/FrameGlide-Predict-2.3.1-B86-arm64.dmg)　·　[**观看 23 秒产品展示**](https://lrylnx.github.io/WindowInterp-Releases/showcase.html)　·　[完整使用指南](docs/history-and-guide.md)　·　[English / Other languages](docs/languages.md)
+[**直接下载 2.3.2 · Build 96**](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.3.2/FrameGlide-Predict-2.3.2-B96-arm64.dmg)　·　[**观看 23 秒产品展示**](https://lrylnx.github.io/WindowInterp-Releases/showcase.html)　·　[完整使用指南](docs/history-and-guide.md)　·　[English / Other languages](docs/languages.md)
 
 </div>
 
@@ -62,6 +62,14 @@ FrameGlide（原名 WindowInterp）通过运动估计生成中间画面，在合
 
 界面示意使用早期 2.0 真实截图；新版设置或布局可能有所变化。内置播放器观看本地视频不需要录屏权限。
 
+## 最新版本 · 2.3.2 Build 96
+
+- 新一轮 Metal 光流计算优化，显著减少离屏光流计算耗时，尤其在高分辨率测试中。
+- 改善高刷新率游戏的异步预测时间戳回退、近重复与同步节奏重建处理。
+- 保留纯 Metal 默认引擎；真实视频画质总体与 Build 94 持平，复杂遮挡、细线、字幕与高速运动伪影仍可能出现。
+
+[M1 Max 内建 120Hz 测试与完整更新说明](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.3.2)
+
 ## 实测，而非仅仅展示 FPS
 
 <img src="docs/showcase/performance.webp" width="100%" alt="Build86 M1 Max 实测，离屏 GPU 命令耗时 1.45 至 1.01 毫秒，飞行实呈 119.84 FPS，P99 8.33 毫秒" />
@@ -75,7 +83,7 @@ FrameGlide（原名 WindowInterp）通过运动估计生成中间画面，在合
 
 M1 Max（24 核 GPU）、macOS 15.8.1、内建 Retina 120Hz。离屏 GPU 测试与窗口短测是两个测试；窗口测试存在 ToDesk 后台竞争负载。帧间隔、GPU 耗时与软件原帧年龄不等于真实鼠标到屏幕延迟。复杂遮挡、快速竖条、细线和姿态变化仍可能有伪影。
 
-[历史 292 轮性能实测](https://lrylnx.github.io/WindowInterp-Releases/) · [画质与测试样张](https://lrylnx.github.io/WindowInterp-Releases/gallery.html) · [统计方法](https://lrylnx.github.io/WindowInterp-Releases/method.html) · [2.3.1 发布说明](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.3.1)
+[历史 292 轮性能实测](https://lrylnx.github.io/WindowInterp-Releases/) · [画质与测试样张](https://lrylnx.github.io/WindowInterp-Releases/gallery.html) · [统计方法](https://lrylnx.github.io/WindowInterp-Releases/method.html) · [2.3.2 最新发布说明](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.3.2) · [2.3.1 历史发布说明](https://github.com/lrylnx/WindowInterp-Releases/releases/tag/v2.3.1)
 
 ## 23 秒认识 FrameGlide
 
@@ -91,7 +99,7 @@ M1 Max（24 核 GPU）、macOS 15.8.1、内建 Retina 120Hz。离屏 GPU 测试�
 
 ## 安装与使用
 
-1. [下载最新版 DMG](https://github.com/lrylnx/WindowInterp-Releases/releases/latest)，核对 [SHA256](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.3.1/SHA256SUMS.txt)。
+1. [下载最新版 DMG](https://github.com/lrylnx/WindowInterp-Releases/releases/latest)，核对 [SHA256](https://github.com/lrylnx/WindowInterp-Releases/releases/download/v2.3.2/SHA256SUMS.txt)。
 2. 退出旧版 FrameGlide 和独立播放器。将 DMG 中的应用拖入「应用程序」。
 3. 打开 FrameGlide，选择窗口或本地视频。窗口采集需要授予系统屏幕与系统录音权限；本地视频直连无需录屏。
 4. 可以通过鼠标悬浮胶囊，或者 `Control + Option + F` 快速对当前窗口开始插帧。
@@ -102,7 +110,7 @@ M1 Max（24 核 GPU）、macOS 15.8.1、内建 Retina 120Hz。离屏 GPU 测试�
 
 ## English
 
-**FrameGlide** is a native real-time frame generation tool for Apple Silicon Macs (macOS 15+). It supports window interpolation, low-latency game modes, capture previews and direct local video playback. Build 86 optimizes the default Metal motion estimation engine; an optional ANE-assisted path is experimental. Results vary by content, hardware and display refresh, and artifacts remain possible. Direct game integration requires developer support.
+**FrameGlide** is a native real-time frame generation tool for Apple Silicon Macs (macOS 15+). It supports window interpolation, low-latency game modes, capture previews and direct local video playback. Build 96 incorporates faster Metal motion estimation and improved prediction timestamp handling; an optional ANE-assisted path is experimental. Results vary by content, hardware and display refresh, and artifacts remain possible. Direct game integration requires developer support.
 
 [Download](https://github.com/lrylnx/WindowInterp-Releases/releases/latest) · [Showcase](https://lrylnx.github.io/WindowInterp-Releases/showcase.html) · [Benchmarks](https://lrylnx.github.io/WindowInterp-Releases/) · [Full guide](docs/history-and-guide.md)
 
